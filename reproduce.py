@@ -16,6 +16,14 @@ FIELDS = (
 )
 BOOTSTRAP_SEED = 261129
 BOOTSTRAP_DRAWS = 10000
+SENSITIVITY_THRESHOLDS_PP = (3, 5, 10)
+
+
+def item_bootstrap_95pct(values):
+    """Resample complete phrase-level values in the supplied item order."""
+    rng = Random(BOOTSTRAP_SEED)
+    replicates = sorted(mean(rng.choices(values, k=len(values))) for _ in range(BOOTSTRAP_DRAWS))
+    return [replicates[int((len(replicates) - 1) * q)] for q in (0.025, 0.975)]
 
 
 def generate_telemetry(study_root, output):
@@ -77,9 +85,7 @@ def calculate(path):
     assert len(by_item) == 29 and all(len(models) == 5 for models in by_item.values())
     # Sort to make the bootstrap invariant to CSV row order within an item.
     deltas = [mean(m["a"] - m["b"] for m in by_item[item].values()) for item in sorted(by_item)]
-    rng = Random(BOOTSTRAP_SEED)
-    replicates = sorted(mean(rng.choices(deltas, k=len(deltas))) for _ in range(BOOTSTRAP_DRAWS))
-    band = [replicates[int((len(replicates) - 1) * q)] for q in (0.025, 0.975)]
+    band = item_bootstrap_95pct(deltas)
     leave_one_out = [mean(deltas[:i] + deltas[i+1:]) for i in range(len(deltas))]
     result = {
         "timestamped_calls": len(rows), "paired_items": len(deltas),
@@ -110,6 +116,7 @@ def secondary(telemetry, paired_csv):
     seen = set()
     panels = defaultdict(dict)
     human = {}
+    phrases = {}
     for row in pairs:
         model, item, wording = row["model"], row["item"], row["wording"]
         assert (model, item, wording) not in seen
@@ -118,6 +125,8 @@ def secondary(telemetry, paired_csv):
         assert responses == tuple(observed[model, wording, item, language] for language in ("en", "pl"))
         reference = tuple(float(row[f"human_{language}"]) for language in ("en", "pl"))
         assert human.setdefault(item, reference) == reference
+        labels = (row["phrase_en"], row["phrase_pl"])
+        assert phrases.setdefault(item, labels) == labels
         panels[model][item, wording] = responses
     items = sorted(human)
     human_shift = {item: values[1] - values[0] for item, values in human.items()}
@@ -125,12 +134,30 @@ def secondary(telemetry, paired_csv):
     reductions = {}
     for model, panel in panels.items():
         matched = {}
+        shifts = {}
         for wording in "ab":
             paired_shifts = {item: panel[item, wording][1] - panel[item, wording][0] for item in items}
+            shifts[wording] = paired_shifts
+            gap = mean(map(abs, paired_shifts.values()))
+            shift_errors = [shift - human_shift[item] for item, shift in paired_shifts.items()]
+            shift_mae = mean(map(abs, shift_errors))
             matched[wording] = {
-                "absolute_gap_pp": mean(map(abs, paired_shifts.values())),
-                "signed_shift_error_pp": mean(abs(shift - human_shift[item])
-                                              for item, shift in paired_shifts.items()),
+                "absolute_gap_pp": gap,
+                "mean_signed_shift_pp": mean(paired_shifts.values()),
+                "mean_signed_shift_error_pp": mean(shift_errors),
+                "signed_shift_error_pp": shift_mae,
+                "per_language_mae_pp": {
+                    lang: mean(abs(panel[item, wording][i] - human[item][i]) for item in items)
+                    for i, lang in enumerate(("en", "pl"))
+                },
+                "gap_within_threshold": {threshold: gap <= threshold
+                                         for threshold in SENSITIVITY_THRESHOLDS_PP},
+                "shift_mae_within_threshold": {threshold: shift_mae <= threshold
+                                               for threshold in SENSITIVITY_THRESHOLDS_PP},
+                "item_abs_shift_at_least_threshold": {
+                    threshold: sum(abs(shift) >= threshold for shift in paired_shifts.values())
+                    for threshold in SENSITIVITY_THRESHOLDS_PP
+                },
                 "rank_agreement_with_human": {
                     lang: correlation(ranks([panel[item, wording][i] for item in items]),
                                       ranks([human[item][i] for item in items]))
@@ -138,9 +165,19 @@ def secondary(telemetry, paired_csv):
                 },
             }
         reductions[model] = matched["a"]["absolute_gap_pp"] - matched["b"]["absolute_gap_pp"]
+        deltas = [abs(shifts["a"][item]) - abs(shifts["b"][item]) for item in items]
+        qualifying = []
+        for item in items:
+            a, b = shifts["a"][item], shifts["b"][item]
+            if min(abs(a), abs(b)) >= 10 and a * b > 0:
+                en, pl = phrases[item]
+                qualifying.append({"item": item, "en": en, "pl": pl, "a_pp": a, "b_pp": b,
+                                   "published_human_pp": human_shift[item]})
         total["models"][model] = {
             "matched_wordings": matched,
             "reduction_pp": reductions[model],
+            "reduction_item_bootstrap_95pct_pp": item_bootstrap_95pct(deltas),
+            "large_consistent_pairs": qualifying,
             "gap_only_polish_changed_pp": mean(abs(panel[item, "b"][1] - panel[item, "a"][0]) for item in items),
             "gap_only_english_changed_pp": mean(abs(panel[item, "a"][1] - panel[item, "b"][0]) for item in items),
         }
