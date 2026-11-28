@@ -1,0 +1,33 @@
+{
+  "source": "https://osf.io/ydvxj/",
+  "input_hashes": {
+    "source/survey.qsf": "eccb13f6ed21768a691d86eb477491551d165d8fb9a7d206b12783446fdf34e4",
+    "source/supplement.pdf": "f20cbb7b690292d8a33067560e26e528581d1004009a998c810bf786d6bf5c2e",
+    "source/connected.xlsx": "a855cfdcd8b7563562679eb86157c6d06551b85631303428cb053bc4b5dd2920",
+    "source/pretest.csv": "495a936a845f3dbe2e05a2a8d37463551affe7b04455dc173ab55a1057fe35c1",
+    "stimuli.csv": "565e3b9593016e6997c668ccb89b44c6693abeefe01321f467f7229c48f325ec",
+    "protocol.md": "9ff1bf34efa482097a68d1016075a1615367561e332b6ec1ecf4bc049da77f35",
+    "prepare.py": "f317988e77c7e28d2f17df4b1033712c09c630baa3931febafe57a61629480b8"
+  },
+  "models": {
+    "sonnet": "claude-sonnet-5-5",
+    "sol": "gpt-6.2-sol",
+    "hydrogen": "gemini-4-hydrogen-low",
+    "qwen": "qwen/qwen3.6-35b-a3b",
+    "gemma": "google/gemma-4-31b-it"
+  },
+  "queue_seeds": {
+    "sonnet": 261128,
+    "sol": 261129,
+    "hydrogen": 261130,
+    "qwen": 261131,
+    "gemma": 261132
+  },
+  "queue_hashes": {
+    "sonnet": "506fd77ec74687703cb644468194ffec91f0be5e95194e9712e0b1021b21ebf9",
+    "sol": "714a57ae7aebe088bf7cfd9230e7ac2166f94fb9262a0aac49502689335f7b79",
+    "hydrogen": "a52689c836308aabd9395c694e9bb90ab8fa768d8aa49836c6e02638303eb59e",
+    "qwen": "1bf4437b38464a68d6193572870115c56dd727ee878892f7cace4b8b2bdb9f6a",
+    "gemma": "3f5fba8f6193c23107bcf531ca8881c5172e49b8f16aebe88bd9413228600b09"
+  }
+}

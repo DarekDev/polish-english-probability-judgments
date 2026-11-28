@@ -1,0 +1,28 @@
+{
+  "model": "claude-sonnet-5-5",
+  "route": "included Claude Code",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--strict-mcp-config",
+    "--tools",
+    "",
+    "--no-session-persistence",
+    "--model",
+    "claude-sonnet-5-5",
+    "--effort",
+    "low",
+    "--system-prompt",
+    "Answer the user's question directly.",
+    "--output-format",
+    "stream-json",
+    "--verbose"
+  ],
+  "harness_sha256": "0f24b0cfd4f21117532de20489f9b423dfe6289afdedabc908dfc2ac788d78d3",
+  "previous_client_hashes": {
+    "hydrogen_batch.py": "3428e9b583295b9a93406b8e7dfa5409d28e8e5e93ef2dfbf5bbffb458eabc2f",
+    "openrouter_qwen_check.py": "361653f7440dc54940ee9f373fbd6f122975de185fd644c93cc45fc253880335"
+  },
+  "router_parameters": null
+}

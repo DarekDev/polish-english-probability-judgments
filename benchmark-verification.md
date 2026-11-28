@@ -1,0 +1,5 @@
+# Benchmark verification
+
+Primary human means come from Supplement A. In the main article, Table 1 agrees on the eight rows it shares with Supplement A. The labels or values in Figure 1 do not always agree with the corresponding rows.
+
+The public long export contains data for 294 participants and 227 after the printed attention and proficiency criteria. The companion workbook contains 227 rows in each Polish bilingual language condition. Its respondent numbers are disjoint across language conditions. To recover the pairing, the code joins each workbook row to the filtered long export by its 27 unaffected ratings, within language. Every vector is unique and all 227 match in each language. The long export uses a duplicate low-chance label and omits almost-always in the Polish record for one respondent. Excluding these two columns from the join and using their wide-export values preserves all 227 pairs. The published means remain the primary benchmark. The public data support the participant-bootstrap sensitivity analysis, and cannot identify the other two participants included in the article's stated N=229.

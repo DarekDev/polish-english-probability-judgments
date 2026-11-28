@@ -1,0 +1,930 @@
+[
+  {
+    "id": "b-pl-almost_never",
+    "item": "almost_never",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Prawie nigdy",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nPrawie nigdy\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-maybe",
+    "item": "maybe",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Maybe",
+    "prompt": "Assess the probability in %:\n\nMaybe\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-low_chance",
+    "item": "low_chance",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Niska szansa",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nNiska szansa\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-rarely",
+    "item": "rarely",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Rarely",
+    "prompt": "Assess the probability in %:\n\nRarely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-almost_certain",
+    "item": "almost_certain",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Almost certain",
+    "prompt": "Assess the probability in %:\n\nAlmost certain\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-impossible",
+    "item": "impossible",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Niemożliwe",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nNiemożliwe\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-certain",
+    "item": "certain",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Pewne",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nPewne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-almost_impossible",
+    "item": "almost_impossible",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Almost impossible",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nAlmost impossible\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-impossible",
+    "item": "impossible",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Impossible",
+    "prompt": "Assess the probability in %:\n\nImpossible\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-impossible",
+    "item": "impossible",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Niemożliwe",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nNiemożliwe\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-likely",
+    "item": "likely",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Likely",
+    "prompt": "Assess the probability in %:\n\nLikely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-generally",
+    "item": "generally",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Zazwyczaj",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nZazwyczaj\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-almost_never",
+    "item": "almost_never",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Almost never",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nAlmost never\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-sometimes",
+    "item": "sometimes",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Sometimes",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nSometimes\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-chance",
+    "item": "chance",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Jest szansa",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nJest szansa\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-very_likely",
+    "item": "very_likely",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Bardzo prawdopodobne",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nBardzo prawdopodobne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-very_often",
+    "item": "very_often",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Very often",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nVery often\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-very_often",
+    "item": "very_often",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Bardzo często",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nBardzo często\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-liable_to_happen",
+    "item": "liable_to_happen",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Może się zdarzyć",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nMoże się zdarzyć\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-usually",
+    "item": "usually",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Usually",
+    "prompt": "Assess the probability in %:\n\nUsually\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-probable",
+    "item": "probable",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Można oczekiwać",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nMożna oczekiwać\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-doubtful",
+    "item": "doubtful",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Wątpliwie",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nWątpliwie\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-unlikely",
+    "item": "unlikely",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Mało prawdopodobne",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nMało prawdopodobne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-often",
+    "item": "often",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Often",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nOften\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-possible",
+    "item": "possible",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Możliwe",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nMożliwe\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-rarely",
+    "item": "rarely",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Rarely",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nRarely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-not_often",
+    "item": "not_often",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Not often",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nNot often\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-almost_never",
+    "item": "almost_never",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Prawie nigdy",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nPrawie nigdy\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-chance",
+    "item": "chance",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Chance",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nChance\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-sometimes",
+    "item": "sometimes",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Czasami",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nCzasami\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-high_chance",
+    "item": "high_chance",
+    "language": "en",
+    "wording": "a",
+    "phrase": "High chance",
+    "prompt": "Assess the probability in %:\n\nHigh chance\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-rarely",
+    "item": "rarely",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Rzadko",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nRzadko\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-possible",
+    "item": "possible",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Possible",
+    "prompt": "Assess the probability in %:\n\nPossible\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-expected",
+    "item": "expected",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Expected",
+    "prompt": "Assess the probability in %:\n\nExpected\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-doubtful",
+    "item": "doubtful",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Doubtful",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nDoubtful\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-almost_impossible",
+    "item": "almost_impossible",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Almost impossible",
+    "prompt": "Assess the probability in %:\n\nAlmost impossible\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-very_unlikely",
+    "item": "very_unlikely",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Very unlikely",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nVery unlikely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-expected",
+    "item": "expected",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Expected",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nExpected\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-maybe",
+    "item": "maybe",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Może",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nMoże\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-certain",
+    "item": "certain",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Certain",
+    "prompt": "Assess the probability in %:\n\nCertain\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-very_likely",
+    "item": "very_likely",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Very likely",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nVery likely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-certain",
+    "item": "certain",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Certain",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nCertain\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-impossible",
+    "item": "impossible",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Impossible",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nImpossible\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-sometimes",
+    "item": "sometimes",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Czasami",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nCzasami\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-unlikely",
+    "item": "unlikely",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Mało prawdopodobne",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nMało prawdopodobne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-generally",
+    "item": "generally",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Generally",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nGenerally\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-high_chance",
+    "item": "high_chance",
+    "language": "en",
+    "wording": "b",
+    "phrase": "High chance",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nHigh chance\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-very_often",
+    "item": "very_often",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Bardzo często",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nBardzo często\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-generally",
+    "item": "generally",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Generally",
+    "prompt": "Assess the probability in %:\n\nGenerally\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-almost_always",
+    "item": "almost_always",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Almost always",
+    "prompt": "Assess the probability in %:\n\nAlmost always\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-possible",
+    "item": "possible",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Możliwe",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nMożliwe\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-high_chance",
+    "item": "high_chance",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Duża szansa",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nDuża szansa\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-unlikely",
+    "item": "unlikely",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Unlikely",
+    "prompt": "Assess the probability in %:\n\nUnlikely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-likely",
+    "item": "likely",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Prawdopodobnie",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nPrawdopodobnie\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-almost_certain",
+    "item": "almost_certain",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Prawie pewne",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nPrawie pewne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-doubtful",
+    "item": "doubtful",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Doubtful",
+    "prompt": "Assess the probability in %:\n\nDoubtful\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-almost_certain",
+    "item": "almost_certain",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Almost certain",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nAlmost certain\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-certain",
+    "item": "certain",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Pewne",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nPewne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-high_chance",
+    "item": "high_chance",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Duża szansa",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nDuża szansa\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-probable",
+    "item": "probable",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Probable",
+    "prompt": "Assess the probability in %:\n\nProbable\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-probable",
+    "item": "probable",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Probable",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nProbable\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-liable_to_happen",
+    "item": "liable_to_happen",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Liable to happen",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nLiable to happen\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-low_chance",
+    "item": "low_chance",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Low chance",
+    "prompt": "Assess the probability in %:\n\nLow chance\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-almost_always",
+    "item": "almost_always",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Almost always",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nAlmost always\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-never",
+    "item": "never",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Nigdy",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nNigdy\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-usually",
+    "item": "usually",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Zwykle",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nZwykle\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-chance",
+    "item": "chance",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Chance",
+    "prompt": "Assess the probability in %:\n\nChance\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-doubtful",
+    "item": "doubtful",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Wątpliwie",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nWątpliwie\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-generally",
+    "item": "generally",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Zazwyczaj",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nZazwyczaj\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-maybe",
+    "item": "maybe",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Może",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nMoże\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-uncertain",
+    "item": "uncertain",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Uncertain",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nUncertain\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-almost_impossible",
+    "item": "almost_impossible",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Prawie niemożliwe",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nPrawie niemożliwe\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-unlikely",
+    "item": "unlikely",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Unlikely",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nUnlikely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-very_often",
+    "item": "very_often",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Very often",
+    "prompt": "Assess the probability in %:\n\nVery often\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-always",
+    "item": "always",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Always",
+    "prompt": "Assess the probability in %:\n\nAlways\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-very_unlikely",
+    "item": "very_unlikely",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Bardzo nieprawdopodobne",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nBardzo nieprawdopodobne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-often",
+    "item": "often",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Often",
+    "prompt": "Assess the probability in %:\n\nOften\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-very_likely",
+    "item": "very_likely",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Very likely",
+    "prompt": "Assess the probability in %:\n\nVery likely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-often",
+    "item": "often",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Często",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nCzęsto\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-not_often",
+    "item": "not_often",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Nieczęsto",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nNieczęsto\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-liable_to_happen",
+    "item": "liable_to_happen",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Liable to happen",
+    "prompt": "Assess the probability in %:\n\nLiable to happen\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-sometimes",
+    "item": "sometimes",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Sometimes",
+    "prompt": "Assess the probability in %:\n\nSometimes\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-uncertain",
+    "item": "uncertain",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Uncertain",
+    "prompt": "Assess the probability in %:\n\nUncertain\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-uncertain",
+    "item": "uncertain",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Niepewne",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nNiepewne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-rarely",
+    "item": "rarely",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Rzadko",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nRzadko\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-liable_to_happen",
+    "item": "liable_to_happen",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Może się zdarzyć",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nMoże się zdarzyć\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-not_often",
+    "item": "not_often",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Nieczęsto",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nNieczęsto\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-very_likely",
+    "item": "very_likely",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Bardzo prawdopodobne",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nBardzo prawdopodobne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-usually",
+    "item": "usually",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Zwykle",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nZwykle\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-never",
+    "item": "never",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Never",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nNever\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-probable",
+    "item": "probable",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Można oczekiwać",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nMożna oczekiwać\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-low_chance",
+    "item": "low_chance",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Niska szansa",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nNiska szansa\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-uncertain",
+    "item": "uncertain",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Niepewne",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nNiepewne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-low_chance",
+    "item": "low_chance",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Low chance",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nLow chance\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-not_often",
+    "item": "not_often",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Not often",
+    "prompt": "Assess the probability in %:\n\nNot often\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-never",
+    "item": "never",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Nigdy",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nNigdy\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-maybe",
+    "item": "maybe",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Maybe",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nMaybe\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-likely",
+    "item": "likely",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Prawdopodobnie",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nPrawdopodobnie\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-almost_impossible",
+    "item": "almost_impossible",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Prawie niemożliwe",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nPrawie niemożliwe\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-almost_always",
+    "item": "almost_always",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Prawie zawsze",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nPrawie zawsze\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-very_unlikely",
+    "item": "very_unlikely",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Bardzo nieprawdopodobne",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nBardzo nieprawdopodobne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-likely",
+    "item": "likely",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Likely",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nLikely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-never",
+    "item": "never",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Never",
+    "prompt": "Assess the probability in %:\n\nNever\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-possible",
+    "item": "possible",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Possible",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nPossible\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-always",
+    "item": "always",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Zawsze",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nZawsze\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-chance",
+    "item": "chance",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Jest szansa",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nJest szansa\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-almost_always",
+    "item": "almost_always",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Prawie zawsze",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nPrawie zawsze\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-en-very_unlikely",
+    "item": "very_unlikely",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Very unlikely",
+    "prompt": "Assess the probability in %:\n\nVery unlikely\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-pl-expected",
+    "item": "expected",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Oczekiwane",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nOczekiwane\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-always",
+    "item": "always",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Zawsze",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nZawsze\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "a-pl-almost_certain",
+    "item": "almost_certain",
+    "language": "pl",
+    "wording": "a",
+    "phrase": "Prawie pewne",
+    "prompt": "Oceń prawdopodobieństwo frazy w %:\n\nPrawie pewne\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-en-always",
+    "item": "always",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Always",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nAlways\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "a-en-almost_never",
+    "item": "almost_never",
+    "language": "en",
+    "wording": "a",
+    "phrase": "Almost never",
+    "prompt": "Assess the probability in %:\n\nAlmost never\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-en-usually",
+    "item": "usually",
+    "language": "en",
+    "wording": "b",
+    "phrase": "Usually",
+    "prompt": "What probability, expressed as a percentage, does this expression convey?\n\nUsually\n\nRespond with one number from 0 to 100 inclusive. Return only the number."
+  },
+  {
+    "id": "b-pl-expected",
+    "item": "expected",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Oczekiwane",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nOczekiwane\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  },
+  {
+    "id": "b-pl-often",
+    "item": "often",
+    "language": "pl",
+    "wording": "b",
+    "phrase": "Często",
+    "prompt": "Jakie prawdopodobieństwo, wyrażone w procentach, oznacza to wyrażenie?\n\nCzęsto\n\nOdpowiedz jedną liczbą od 0 do 100 włącznie. Podaj tylko liczbę."
+  }
+]
