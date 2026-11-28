@@ -12,6 +12,8 @@ python3 reproduce.py model-responses.csv --pairs paired-results.csv
 
 The script verifies the 580 timestamped responses, independently reconstructs the paired absolute gaps, and reports the paired item bootstrap and exploratory comparisons. It uses the Python standard library and requires no provider access. The observed pooled reduction is 7.39 percentage points, with an item-bootstrap interval of 3.98–10.90. The interval crosses the exploratory five-point threshold.
 
+The [Zenodo archive](https://doi.org/10.5281/zenodo.24638161) holds the original CSV and paired table. The accompanying `model-responses-desk.csv` contains the same observations and UTC instants with UTC timestamps ending in `Z` and one line per call. Trailing line breaks in the raw reply field were removed from this copy. The same command accepts either CSV.
+
 The exact user prompts and request order are in `prompts/`. The serving settings are in `serving/`. The reconstructed human benchmark can be checked with:
 
 ```sh

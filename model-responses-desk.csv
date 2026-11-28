@@ -1,0 +1,581 @@
+timestamp,timestamp_unix_ns,started_utc,model,model_id,request_id,phrase_pair,language,wording,phrase,response,probability_pct,analysis_arm,paired_gap_pp
+2026-11-28T22:33:51.254000000Z,1795905231254000000,2026-11-28T22:33:48.871000000Z,sonnet,claude-sonnet-5-5,a-en-usually,usually,en,a,Usually,85,85.0,component,
+2026-11-28T22:33:54.865000000Z,1795905234865000000,2026-11-28T22:33:51.255000000Z,sonnet,claude-sonnet-5-5,b-pl-doubtful,doubtful,pl,b,Wątpliwie,20,20.0,explicit,0.0
+2026-11-28T22:33:55.396000000Z,1795905235396000000,2026-11-28T22:33:48.822000000Z,sol,gpt-6.2-sol,a-pl-almost_impossible,almost_impossible,pl,a,Prawie niemożliwe,1,1.0,survey_header,0.0
+2026-11-28T22:33:58.020000000Z,1795905238020000000,2026-11-28T22:33:54.866000000Z,sonnet,claude-sonnet-5-5,b-pl-very_unlikely,very_unlikely,pl,b,Bardzo nieprawdopodobne,5,5.0,explicit,0.0
+2026-11-28T22:34:00.433000000Z,1795905240433000000,2026-11-28T22:33:58.021000000Z,sonnet,claude-sonnet-5-5,b-en-not_often,not_often,en,b,Not often,20,20.0,component,
+2026-11-28T22:34:01.780000000Z,1795905241780000000,2026-11-28T22:33:55.397000000Z,sol,gpt-6.2-sol,b-en-rarely,rarely,en,b,Rarely,10,10.0,component,
+2026-11-28T22:34:03.059000000Z,1795905243059000000,2026-11-28T22:34:00.434000000Z,sonnet,claude-sonnet-5-5,a-pl-always,always,pl,a,Zawsze,99,99.0,survey_header,0.0
+2026-11-28T22:34:05.552000000Z,1795905245552000000,2026-11-28T22:34:03.060000000Z,sonnet,claude-sonnet-5-5,b-en-unlikely,unlikely,en,b,Unlikely,20,20.0,component,
+2026-11-28T22:34:06.928000000Z,1795905246928000000,2026-11-28T22:34:01.780000000Z,sol,gpt-6.2-sol,a-pl-chance,chance,pl,a,Jest szansa,30,30.0,survey_header,20.0
+2026-11-28T22:34:08.325000000Z,1795905248325000000,2026-11-28T22:34:05.553000000Z,sonnet,claude-sonnet-5-5,b-en-usually,usually,en,b,Usually,85,85.0,component,
+2026-11-28T22:34:10.819000000Z,1795905250819000000,2026-11-28T22:34:08.326000000Z,sonnet,claude-sonnet-5-5,b-pl-almost_always,almost_always,pl,b,Prawie zawsze,95,95.0,explicit,0.0
+2026-11-28T22:34:11.743000000Z,1795905251743000000,2026-11-28T22:34:06.929000000Z,sol,gpt-6.2-sol,b-pl-not_often,not_often,pl,b,Nieczęsto,20,20.0,explicit,0.0
+2026-11-28T22:34:13.433000000Z,1795905253433000000,2026-11-28T22:34:10.820000000Z,sonnet,claude-sonnet-5-5,b-pl-almost_never,almost_never,pl,b,Prawie nigdy,3,3.0,explicit,1.0
+2026-11-28T22:34:16.040000000Z,1795905256040000000,2026-11-28T22:34:13.435000000Z,sonnet,claude-sonnet-5-5,a-en-probable,probable,en,a,Probable,70,70.0,component,
+2026-11-28T22:34:17.413000000Z,1795905257413000000,2026-11-28T22:34:11.744000000Z,sol,gpt-6.2-sol,a-pl-very_likely,very_likely,pl,a,Bardzo prawdopodobne,90,90.0,survey_header,0.0
+2026-11-28T22:34:18.658000000Z,1795905258658000000,2026-11-28T22:34:16.041000000Z,sonnet,claude-sonnet-5-5,a-pl-impossible,impossible,pl,a,Niemożliwe,0,0.0,survey_header,0.0
+2026-11-28T22:34:21.113000000Z,1795905261113000000,2026-11-28T22:34:18.659000000Z,sonnet,claude-sonnet-5-5,b-pl-uncertain,uncertain,pl,b,Niepewne,50,50.0,explicit,0.0
+2026-11-28T22:34:22.224000000Z,1795905262224000000,2026-11-28T22:34:17.414000000Z,sol,gpt-6.2-sol,b-pl-almost_certain,almost_certain,pl,b,Prawie pewne,95,95.0,explicit,0.0
+2026-11-28T22:34:23.684000000Z,1795905263684000000,2026-11-28T22:34:21.114000000Z,sonnet,claude-sonnet-5-5,b-pl-chance,chance,pl,b,Jest szansa,30,30.0,explicit,20.0
+2026-11-28T22:34:26.127000000Z,1795905266127000000,2026-11-28T22:34:23.685000000Z,sonnet,claude-sonnet-5-5,b-pl-likely,likely,pl,b,Prawdopodobnie,70,70.0,explicit,0.0
+2026-11-28T22:34:27.029000000Z,1795905267029000000,2026-11-28T22:34:22.224000000Z,sol,gpt-6.2-sol,b-pl-sometimes,sometimes,pl,b,Czasami,30,30.0,explicit,20.0
+2026-11-28T22:34:28.620000000Z,1795905268620000000,2026-11-28T22:34:26.127000000Z,sonnet,claude-sonnet-5-5,b-pl-almost_certain,almost_certain,pl,b,Prawie pewne,95,95.0,explicit,0.0
+2026-11-28T22:34:31.370000000Z,1795905271370000000,2026-11-28T22:34:28.621000000Z,sonnet,claude-sonnet-5-5,a-pl-very_often,very_often,pl,a,Bardzo często,90,90.0,survey_header,5.0
+2026-11-28T22:34:31.708000000Z,1795905271708000000,2026-11-28T22:34:27.029000000Z,sol,gpt-6.2-sol,a-en-chance,chance,en,a,Chance,50,50.0,component,
+2026-11-28T22:34:33.843000000Z,1795905273843000000,2026-11-28T22:34:31.371000000Z,sonnet,claude-sonnet-5-5,b-pl-generally,generally,pl,b,Zazwyczaj,80,80.0,explicit,5.0
+2026-11-28T22:34:36.140000000Z,1795905276140000000,2026-11-28T22:34:33.844000000Z,sonnet,claude-sonnet-5-5,a-en-very_often,very_often,en,a,Very often,85,85.0,component,
+2026-11-28T22:34:37.470000000Z,1795905277470000000,2026-11-28T22:34:31.708000000Z,sol,gpt-6.2-sol,a-pl-doubtful,doubtful,pl,a,Wątpliwie,25,25.0,survey_header,0.0
+2026-11-28T22:34:38.725000000Z,1795905278725000000,2026-11-28T22:34:36.141000000Z,sonnet,claude-sonnet-5-5,a-pl-almost_impossible,almost_impossible,pl,a,Prawie niemożliwe,3,3.0,survey_header,1.0
+2026-11-28T22:34:41.332000000Z,1795905281332000000,2026-11-28T22:34:38.726000000Z,sonnet,claude-sonnet-5-5,b-en-likely,likely,en,b,Likely,70,70.0,component,
+2026-11-28T22:34:42.731000000Z,1795905282731000000,2026-11-28T22:34:37.471000000Z,sol,gpt-6.2-sol,a-en-liable_to_happen,liable_to_happen,en,a,Liable to happen,65,65.0,component,
+2026-11-28T22:34:43.833000000Z,1795905283833000000,2026-11-28T22:34:41.334000000Z,sonnet,claude-sonnet-5-5,a-pl-expected,expected,pl,a,Oczekiwane,65,65.0,survey_header,10.0
+2026-11-28T22:34:46.324000000Z,1795905286324000000,2026-11-28T22:34:43.834000000Z,sonnet,claude-sonnet-5-5,a-en-very_unlikely,very_unlikely,en,a,Very unlikely,5,5.0,component,
+2026-11-28T22:34:48.353000000Z,1795905288353000000,2026-11-28T22:34:43.502000000Z,sol,gpt-6.2-sol,a-pl-probable,probable,pl,a,Można oczekiwać,75,75.0,survey_header,0.0
+2026-11-28T22:34:48.904000000Z,1795905288904000000,2026-11-28T22:34:46.326000000Z,sonnet,claude-sonnet-5-5,a-pl-very_unlikely,very_unlikely,pl,a,Bardzo nieprawdopodobne,5,5.0,survey_header,0.0
+2026-11-28T22:34:51.366000000Z,1795905291366000000,2026-11-28T22:34:48.904000000Z,sonnet,claude-sonnet-5-5,a-en-often,often,en,a,Often,75,75.0,component,
+2026-11-28T22:34:53.759000000Z,1795905293759000000,2026-11-28T22:34:48.355000000Z,sol,gpt-6.2-sol,a-en-sometimes,sometimes,en,a,Sometimes,40,40.0,component,
+2026-11-28T22:34:54.440000000Z,1795905294440000000,2026-11-28T22:34:51.367000000Z,sonnet,claude-sonnet-5-5,a-en-sometimes,sometimes,en,a,Sometimes,35,35.0,component,
+2026-11-28T22:34:57.783000000Z,1795905297783000000,2026-11-28T22:34:54.441000000Z,sonnet,claude-sonnet-5-5,b-pl-high_chance,high_chance,pl,b,Duża szansa,80,80.0,explicit,0.0
+2026-11-28T22:34:59.936000000Z,1795905299936000000,2026-11-28T22:34:53.760000000Z,sol,gpt-6.2-sol,b-en-uncertain,uncertain,en,b,Uncertain,50,50.0,component,
+2026-11-28T22:35:00.882000000Z,1795905300882000000,2026-11-28T22:34:57.784000000Z,sonnet,claude-sonnet-5-5,b-en-expected,expected,en,b,Expected,75,75.0,component,
+2026-11-28T22:35:03.700000000Z,1795905303700000000,2026-11-28T22:35:00.883000000Z,sonnet,claude-sonnet-5-5,a-en-always,always,en,a,Always,99,99.0,component,
+2026-11-28T22:35:05.933000000Z,1795905305933000000,2026-11-28T22:34:59.938000000Z,sol,gpt-6.2-sol,a-en-possible,possible,en,a,Possible,50,50.0,component,
+2026-11-28T22:35:06.131000000Z,1795905306131000000,2026-11-28T22:35:03.701000000Z,sonnet,claude-sonnet-5-5,b-en-sometimes,sometimes,en,b,Sometimes,40,40.0,component,
+2026-11-28T22:35:08.751000000Z,1795905308751000000,2026-11-28T22:35:06.132000000Z,sonnet,claude-sonnet-5-5,a-en-almost_never,almost_never,en,a,Almost never,5,5.0,component,
+2026-11-28T22:35:10.438000000Z,1795905310438000000,2026-11-28T22:35:05.935000000Z,sol,gpt-6.2-sol,a-en-certain,certain,en,a,Certain,100,100.0,component,
+2026-11-28T22:35:11.097000000Z,1795905311097000000,2026-11-28T22:35:08.752000000Z,sonnet,claude-sonnet-5-5,b-en-impossible,impossible,en,b,Impossible,0,0.0,component,
+2026-11-28T22:35:13.525000000Z,1795905313525000000,2026-11-28T22:35:11.098000000Z,sonnet,claude-sonnet-5-5,b-en-almost_impossible,almost_impossible,en,b,Almost impossible,2,2.0,component,
+2026-11-28T22:35:15.935000000Z,1795905315935000000,2026-11-28T22:35:13.527000000Z,sonnet,claude-sonnet-5-5,b-pl-rarely,rarely,pl,b,Rzadko,10,10.0,explicit,0.0
+2026-11-28T22:35:16.257000000Z,1795905316257000000,2026-11-28T22:35:10.439000000Z,sol,gpt-6.2-sol,b-pl-expected,expected,pl,b,Oczekiwane,80,80.0,explicit,0.0
+2026-11-28T22:35:18.275000000Z,1795905318275000000,2026-11-28T22:35:15.936000000Z,sonnet,claude-sonnet-5-5,b-en-often,often,en,b,Often,70,70.0,component,
+2026-11-28T22:35:20.707000000Z,1795905320707000000,2026-11-28T22:35:18.277000000Z,sonnet,claude-sonnet-5-5,b-pl-impossible,impossible,pl,b,Niemożliwe,0,0.0,explicit,0.0
+2026-11-28T22:35:21.007000000Z,1795905321007000000,2026-11-28T22:35:16.258000000Z,sol,gpt-6.2-sol,a-en-probable,probable,en,a,Probable,75,75.0,component,
+2026-11-28T22:35:23.011000000Z,1795905323011000000,2026-11-28T22:35:20.708000000Z,sonnet,claude-sonnet-5-5,a-en-high_chance,high_chance,en,a,High chance,80,80.0,component,
+2026-11-28T22:35:23.734000000Z,1795905323734000000,2026-11-28T22:35:22.984000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-often,often,pl,a,Często,95,95.0,survey_header,45.0
+2026-11-28T22:35:23.792000000Z,1795905323792000000,2026-11-28T22:35:22.985000000Z,gemma,google/gemma-4-31b-it,b-en-maybe,maybe,en,b,Maybe,50,50.0,component,
+2026-11-28T22:35:24.397000000Z,1795905324397000000,2026-11-28T22:35:23.794000000Z,gemma,google/gemma-4-31b-it,b-en-sometimes,sometimes,en,b,Sometimes,50,50.0,component,
+2026-11-28T22:35:24.546000000Z,1795905324546000000,2026-11-28T22:35:23.735000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-certain,certain,en,a,Certain,100,100.0,component,
+2026-11-28T22:35:24.928000000Z,1795905324928000000,2026-11-28T22:35:24.401000000Z,gemma,google/gemma-4-31b-it,a-pl-impossible,impossible,pl,a,Niemożliwe,0,0.0,survey_header,0.0
+2026-11-28T22:35:24.978000000Z,1795905324978000000,2026-11-28T22:35:24.550000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-very_unlikely,very_unlikely,pl,a,Bardzo nieprawdopodobne,0,0.0,survey_header,5.0
+2026-11-28T22:35:24.993000000Z,1795905324993000000,2026-11-28T22:35:21.008000000Z,sol,gpt-6.2-sol,b-pl-uncertain,uncertain,pl,b,Niepewne,50,50.0,explicit,0.0
+2026-11-28T22:35:25.398000000Z,1795905325398000000,2026-11-28T22:35:24.980000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-sometimes,sometimes,pl,b,Czasami,50,50.0,explicit,0.0
+2026-11-28T22:35:25.444000000Z,1795905325444000000,2026-11-28T22:35:24.932000000Z,gemma,google/gemma-4-31b-it,b-pl-almost_impossible,almost_impossible,pl,b,Prawie niemożliwe,1,1.0,explicit,0.0
+2026-11-28T22:35:25.638000000Z,1795905325638000000,2026-11-28T22:35:23.012000000Z,sonnet,claude-sonnet-5-5,a-en-certain,certain,en,a,Certain,100,100.0,component,
+2026-11-28T22:35:25.982000000Z,1795905325982000000,2026-11-28T22:35:25.399000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-chance,chance,en,b,Chance,50,50.0,component,
+2026-11-28T22:35:26.061000000Z,1795905326061000000,2026-11-28T22:35:25.445000000Z,gemma,google/gemma-4-31b-it,a-en-doubtful,doubtful,en,a,Doubtful,25,25.0,component,
+2026-11-28T22:35:26.608000000Z,1795905326608000000,2026-11-28T22:35:26.063000000Z,gemma,google/gemma-4-31b-it,b-pl-uncertain,uncertain,pl,b,Niepewne,50,50.0,explicit,0.0
+2026-11-28T22:35:26.787000000Z,1795905326787000000,2026-11-28T22:35:25.984000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-almost_certain,almost_certain,pl,a,Prawie pewne,95,95.0,survey_header,0.0
+2026-11-28T22:35:27.510000000Z,1795905327510000000,2026-11-28T22:35:26.790000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-doubtful,doubtful,pl,b,Wątpliwie,10,10.0,explicit,10.0
+2026-11-28T22:35:27.942000000Z,1795905327942000000,2026-11-28T22:35:26.610000000Z,gemma,google/gemma-4-31b-it,b-pl-maybe,maybe,pl,b,Może,50,50.0,explicit,0.0
+2026-11-28T22:35:27.952000000Z,1795905327952000000,2026-11-28T22:35:25.638000000Z,sonnet,claude-sonnet-5-5,b-en-high_chance,high_chance,en,b,High chance,80,80.0,component,
+2026-11-28T22:35:28.070000000Z,1795905328070000000,2026-11-28T22:35:22.985000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-almost_never,almost_never,pl,b,Prawie nigdy,2,2.0,explicit,3.0
+2026-11-28T22:35:28.314000000Z,1795905328314000000,2026-11-28T22:35:27.512000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-maybe,maybe,en,a,Maybe,50,50.0,component,
+2026-11-28T22:35:28.716000000Z,1795905328716000000,2026-11-28T22:35:28.315000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-very_likely,very_likely,pl,a,Bardzo prawdopodobne,0,0.0,survey_header,85.0
+2026-11-28T22:35:29.198000000Z,1795905329198000000,2026-11-28T22:35:24.995000000Z,sol,gpt-6.2-sol,b-pl-certain,certain,pl,b,Pewne,100,100.0,explicit,0.0
+2026-11-28T22:35:29.527000000Z,1795905329527000000,2026-11-28T22:35:28.719000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-expected,expected,pl,b,Oczekiwane,50,50.0,explicit,0.0
+2026-11-28T22:35:30.038000000Z,1795905330038000000,2026-11-28T22:35:29.530000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-likely,likely,pl,b,Prawdopodobnie,50,50.0,explicit,25.0
+2026-11-28T22:35:30.286000000Z,1795905330286000000,2026-11-28T22:35:27.952000000Z,sonnet,claude-sonnet-5-5,a-en-rarely,rarely,en,a,Rarely,10,10.0,component,
+2026-11-28T22:35:30.447000000Z,1795905330447000000,2026-11-28T22:35:30.040000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-almost_always,almost_always,en,b,Almost always,95,95.0,component,
+2026-11-28T22:35:30.886000000Z,1795905330886000000,2026-11-28T22:35:27.944000000Z,gemma,google/gemma-4-31b-it,a-pl-very_often,very_often,pl,a,Bardzo często,100,100.0,survey_header,20.0
+2026-11-28T22:35:30.893000000Z,1795905330893000000,2026-11-28T22:35:30.450000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-doubtful,doubtful,pl,a,Wątpliwie,100,100.0,survey_header,50.0
+2026-11-28T22:35:31.032000000Z,1795905331032000000,2026-11-28T22:35:28.071000000Z,hydrogen,gemini-4-hydrogen-low,a-en-maybe,maybe,en,a,Maybe,50,50.0,component,
+2026-11-28T22:35:31.313000000Z,1795905331313000000,2026-11-28T22:35:30.894000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-rarely,rarely,pl,b,Rzadko,10,10.0,explicit,5.0
+2026-11-28T22:35:31.573000000Z,1795905331573000000,2026-11-28T22:35:30.889000000Z,gemma,google/gemma-4-31b-it,a-pl-low_chance,low_chance,pl,a,Niska szansa,20,20.0,survey_header,0.0
+2026-11-28T22:35:31.822000000Z,1795905331822000000,2026-11-28T22:35:31.315000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-liable_to_happen,liable_to_happen,pl,b,Może się zdarzyć,50,50.0,explicit,0.0
+2026-11-28T22:35:32.258000000Z,1795905332258000000,2026-11-28T22:35:31.825000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-generally,generally,en,b,Generally,50,50.0,component,
+2026-11-28T22:35:32.367000000Z,1795905332367000000,2026-11-28T22:35:31.575000000Z,gemma,google/gemma-4-31b-it,b-en-never,never,en,b,Never,0,0.0,component,
+2026-11-28T22:35:32.800000000Z,1795905332800000000,2026-11-28T22:35:32.261000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-often,often,en,b,Often,50,50.0,component,
+2026-11-28T22:35:32.851000000Z,1795905332851000000,2026-11-28T22:35:30.287000000Z,sonnet,claude-sonnet-5-5,b-pl-probable,probable,pl,b,Można oczekiwać,70,70.0,explicit,5.0
+2026-11-28T22:35:33.210000000Z,1795905333210000000,2026-11-28T22:35:32.802000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-maybe,maybe,pl,b,Może,50,50.0,explicit,0.0
+2026-11-28T22:35:33.618000000Z,1795905333618000000,2026-11-28T22:35:33.213000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-always,always,pl,b,Zawsze,100,100.0,explicit,0.0
+2026-11-28T22:35:33.623000000Z,1795905333623000000,2026-11-28T22:35:29.199000000Z,sol,gpt-6.2-sol,b-en-very_unlikely,very_unlikely,en,b,Very unlikely,5,5.0,component,
+2026-11-28T22:35:33.651000000Z,1795905333651000000,2026-11-28T22:35:32.370000000Z,gemma,google/gemma-4-31b-it,a-pl-not_often,not_often,pl,a,Nieczęsto,85,85.0,survey_header,65.0
+2026-11-28T22:35:34.039000000Z,1795905334039000000,2026-11-28T22:35:31.032000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-low_chance,low_chance,pl,b,Niska szansa,20,20.0,explicit,5.0
+2026-11-28T22:35:34.067000000Z,1795905334067000000,2026-11-28T22:35:33.621000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-very_often,very_often,en,a,Very often,80,80.0,component,
+2026-11-28T22:35:34.175000000Z,1795905334175000000,2026-11-28T22:35:33.651000000Z,gemma,google/gemma-4-31b-it,b-pl-certain,certain,pl,b,Pewne,100,100.0,explicit,0.0
+2026-11-28T22:35:34.696000000Z,1795905334696000000,2026-11-28T22:35:34.175000000Z,gemma,google/gemma-4-31b-it,a-en-certain,certain,en,a,Certain,100,100.0,component,
+2026-11-28T22:35:34.852000000Z,1795905334852000000,2026-11-28T22:35:34.068000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-impossible,impossible,pl,a,Niemożliwe,0,0.0,survey_header,0.0
+2026-11-28T22:35:35.199000000Z,1795905335199000000,2026-11-28T22:35:34.699000000Z,gemma,google/gemma-4-31b-it,a-pl-rarely,rarely,pl,a,Rzadko,10,10.0,survey_header,0.0
+2026-11-28T22:35:35.317000000Z,1795905335317000000,2026-11-28T22:35:32.851000000Z,sonnet,claude-sonnet-5-5,a-en-possible,possible,en,a,Possible,50,50.0,component,
+2026-11-28T22:35:35.363000000Z,1795905335363000000,2026-11-28T22:35:34.856000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-possible,possible,en,b,Possible,50,50.0,component,
+2026-11-28T22:35:35.714000000Z,1795905335714000000,2026-11-28T22:35:35.201000000Z,gemma,google/gemma-4-31b-it,a-pl-very_likely,very_likely,pl,a,Bardzo prawdopodobne,90,90.0,survey_header,0.0
+2026-11-28T22:35:36.213000000Z,1795905336213000000,2026-11-28T22:35:35.366000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-almost_never,almost_never,pl,a,Prawie nigdy,5,5.0,survey_header,5.0
+2026-11-28T22:35:36.225000000Z,1795905336225000000,2026-11-28T22:35:35.717000000Z,gemma,google/gemma-4-31b-it,b-en-liable_to_happen,liable_to_happen,en,b,Liable to happen,50,50.0,component,
+2026-11-28T22:35:36.318000000Z,1795905336318000000,2026-11-28T22:35:34.041000000Z,hydrogen,gemini-4-hydrogen-low,a-en-rarely,rarely,en,a,Rarely,10,10.0,component,
+2026-11-28T22:35:36.801000000Z,1795905336801000000,2026-11-28T22:35:36.226000000Z,gemma,google/gemma-4-31b-it,a-en-chance,chance,en,a,Chance,50,50.0,component,
+2026-11-28T22:35:37.012000000Z,1795905337012000000,2026-11-28T22:35:36.215000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-almost_certain,almost_certain,pl,b,Prawie pewne,100,100.0,explicit,5.0
+2026-11-28T22:35:37.260000000Z,1795905337260000000,2026-11-28T22:35:36.804000000Z,gemma,google/gemma-4-31b-it,b-pl-impossible,impossible,pl,b,Niemożliwe,0,0.0,explicit,0.0
+2026-11-28T22:35:37.463000000Z,1795905337463000000,2026-11-28T22:35:37.015000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-usually,usually,pl,b,Zwykle,50,50.0,explicit,30.0
+2026-11-28T22:35:37.784000000Z,1795905337784000000,2026-11-28T22:35:37.264000000Z,gemma,google/gemma-4-31b-it,a-en-almost_impossible,almost_impossible,en,a,Almost impossible,1,1.0,component,
+2026-11-28T22:35:37.785000000Z,1795905337785000000,2026-11-28T22:35:35.318000000Z,sonnet,claude-sonnet-5-5,b-pl-almost_impossible,almost_impossible,pl,b,Prawie niemożliwe,2,2.0,explicit,0.0
+2026-11-28T22:35:37.911000000Z,1795905337911000000,2026-11-28T22:35:37.466000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-low_chance,low_chance,pl,a,Niska szansa,10,10.0,survey_header,0.0
+2026-11-28T22:35:38.326000000Z,1795905338326000000,2026-11-28T22:35:37.914000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-expected,expected,en,b,Expected,50,50.0,component,
+2026-11-28T22:35:38.423000000Z,1795905338423000000,2026-11-28T22:35:34.102000000Z,sol,gpt-6.2-sol,a-pl-low_chance,low_chance,pl,a,Niska szansa,20,20.0,survey_header,0.0
+2026-11-28T22:35:38.655000000Z,1795905338655000000,2026-11-28T22:35:37.790000000Z,gemma,google/gemma-4-31b-it,b-pl-very_often,very_often,pl,b,Bardzo często,80,80.0,explicit,0.0
+2026-11-28T22:35:38.919000000Z,1795905338919000000,2026-11-28T22:35:38.329000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-never,never,en,a,Never,0,0.0,component,
+2026-11-28T22:35:39.064000000Z,1795905339064000000,2026-11-28T22:35:36.318000000Z,hydrogen,gemini-4-hydrogen-low,a-en-almost_certain,almost_certain,en,a,Almost certain,95,95.0,component,
+2026-11-28T22:35:39.309000000Z,1795905339309000000,2026-11-28T22:35:38.658000000Z,gemma,google/gemma-4-31b-it,a-en-low_chance,low_chance,en,a,Low chance,20,20.0,component,
+2026-11-28T22:35:39.353000000Z,1795905339353000000,2026-11-28T22:35:38.920000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-very_often,very_often,en,b,Very often,80,80.0,component,
+2026-11-28T22:35:39.778000000Z,1795905339778000000,2026-11-28T22:35:39.354000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-very_likely,very_likely,pl,b,Bardzo prawdopodobne,80,80.0,explicit,10.0
+2026-11-28T22:35:39.843000000Z,1795905339843000000,2026-11-28T22:35:39.309000000Z,gemma,google/gemma-4-31b-it,a-en-never,never,en,a,Never,0,0.0,component,
+2026-11-28T22:35:40.206000000Z,1795905340206000000,2026-11-28T22:35:39.780000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-likely,likely,pl,a,Prawdopodobnie,100,100.0,survey_header,50.0
+2026-11-28T22:35:40.225000000Z,1795905340225000000,2026-11-28T22:35:37.787000000Z,sonnet,claude-sonnet-5-5,b-pl-very_likely,very_likely,pl,b,Bardzo prawdopodobne,85,85.0,explicit,0.0
+2026-11-28T22:35:40.626000000Z,1795905340626000000,2026-11-28T22:35:40.208000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-almost_certain,almost_certain,en,b,Almost certain,95,95.0,component,
+2026-11-28T22:35:40.739000000Z,1795905340739000000,2026-11-28T22:35:39.845000000Z,gemma,google/gemma-4-31b-it,b-pl-chance,chance,pl,b,Jest szansa,50,50.0,explicit,0.0
+2026-11-28T22:35:41.273000000Z,1795905341273000000,2026-11-28T22:35:40.741000000Z,gemma,google/gemma-4-31b-it,b-en-impossible,impossible,en,b,Impossible,0,0.0,component,
+2026-11-28T22:35:41.300000000Z,1795905341300000000,2026-11-28T22:35:39.065000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-impossible,impossible,pl,a,Niemożliwe,0,0.0,survey_header,0.0
+2026-11-28T22:35:41.432000000Z,1795905341432000000,2026-11-28T22:35:40.629000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-chance,chance,en,a,Chance,50,50.0,component,
+2026-11-28T22:35:41.834000000Z,1795905341834000000,2026-11-28T22:35:41.433000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-possible,possible,pl,b,Możliwe,50,50.0,explicit,0.0
+2026-11-28T22:35:41.923000000Z,1795905341923000000,2026-11-28T22:35:41.278000000Z,gemma,google/gemma-4-31b-it,b-pl-almost_always,almost_always,pl,b,Prawie zawsze,95,95.0,explicit,0.0
+2026-11-28T22:35:42.229000000Z,1795905342229000000,2026-11-28T22:35:41.836000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-almost_impossible,almost_impossible,pl,b,Prawie niemożliwe,0,0.0,explicit,0.0
+2026-11-28T22:35:42.647000000Z,1795905342647000000,2026-11-28T22:35:42.233000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-not_often,not_often,en,a,Not often,20,20.0,component,
+2026-11-28T22:35:42.844000000Z,1795905342844000000,2026-11-28T22:35:40.226000000Z,sonnet,claude-sonnet-5-5,b-en-very_unlikely,very_unlikely,en,b,Very unlikely,5,5.0,component,
+2026-11-28T22:35:42.898000000Z,1795905342898000000,2026-11-28T22:35:41.927000000Z,gemma,google/gemma-4-31b-it,a-en-usually,usually,en,a,Usually,80,80.0,component,
+2026-11-28T22:35:43.077000000Z,1795905343077000000,2026-11-28T22:35:42.649000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-very_often,very_often,pl,a,Bardzo często,95,95.0,survey_header,15.0
+2026-11-28T22:35:43.318000000Z,1795905343318000000,2026-11-28T22:35:38.423000000Z,sol,gpt-6.2-sol,a-pl-high_chance,high_chance,pl,a,Duża szansa,80,80.0,survey_header,0.0
+2026-11-28T22:35:43.507000000Z,1795905343507000000,2026-11-28T22:35:43.079000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-sometimes,sometimes,pl,a,Czasami,100,100.0,survey_header,50.0
+2026-11-28T22:35:43.739000000Z,1795905343739000000,2026-11-28T22:35:41.301000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-certain,certain,pl,a,Pewne,100,100.0,survey_header,0.0
+2026-11-28T22:35:43.979000000Z,1795905343979000000,2026-11-28T22:35:43.511000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-almost_always,almost_always,pl,b,Prawie zawsze,95,95.0,explicit,0.0
+2026-11-28T22:35:44.434000000Z,1795905344434000000,2026-11-28T22:35:43.980000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-high_chance,high_chance,en,a,High chance,85,85.0,component,
+2026-11-28T22:35:45.163000000Z,1795905345163000000,2026-11-28T22:35:42.845000000Z,sonnet,claude-sonnet-5-5,b-en-maybe,maybe,en,b,Maybe,50,50.0,component,
+2026-11-28T22:35:45.212000000Z,1795905345212000000,2026-11-28T22:35:42.901000000Z,gemma,google/gemma-4-31b-it,b-en-not_often,not_often,en,b,Not often,20,20.0,component,
+2026-11-28T22:35:45.500000000Z,1795905345500000000,2026-11-28T22:35:44.437000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-always,always,pl,a,Zawsze,100,100.0,survey_header,0.0
+2026-11-28T22:35:45.826000000Z,1795905345826000000,2026-11-28T22:35:45.215000000Z,gemma,google/gemma-4-31b-it,a-pl-unlikely,unlikely,pl,a,Mało prawdopodobne,20,20.0,survey_header,0.0
+2026-11-28T22:35:46.059000000Z,1795905346059000000,2026-11-28T22:35:43.741000000Z,hydrogen,gemini-4-hydrogen-low,b-en-almost_impossible,almost_impossible,en,b,Almost impossible,2,2.0,component,
+2026-11-28T22:35:46.510000000Z,1795905346510000000,2026-11-28T22:35:45.827000000Z,gemma,google/gemma-4-31b-it,a-en-high_chance,high_chance,en,a,High chance,80,80.0,component,
+2026-11-28T22:35:46.671000000Z,1795905346671000000,2026-11-28T22:35:45.503000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-very_unlikely,very_unlikely,en,a,Very unlikely,5,5.0,component,
+2026-11-28T22:35:47.102000000Z,1795905347102000000,2026-11-28T22:35:46.513000000Z,gemma,google/gemma-4-31b-it,a-en-uncertain,uncertain,en,a,Uncertain,50,50.0,component,
+2026-11-28T22:35:47.422000000Z,1795905347422000000,2026-11-28T22:35:46.675000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-probable,probable,pl,a,Można oczekiwać,95,95.0,survey_header,45.0
+2026-11-28T22:35:47.633000000Z,1795905347633000000,2026-11-28T22:35:45.164000000Z,sonnet,claude-sonnet-5-5,a-en-almost_impossible,almost_impossible,en,a,Almost impossible,2,2.0,component,
+2026-11-28T22:35:47.664000000Z,1795905347664000000,2026-11-28T22:35:43.319000000Z,sol,gpt-6.2-sol,a-pl-almost_certain,almost_certain,pl,a,Prawie pewne,95,95.0,survey_header,0.0
+2026-11-28T22:35:47.687000000Z,1795905347687000000,2026-11-28T22:35:47.105000000Z,gemma,google/gemma-4-31b-it,b-pl-expected,expected,pl,b,Oczekiwane,50,50.0,explicit,50.0
+2026-11-28T22:35:47.865000000Z,1795905347865000000,2026-11-28T22:35:47.426000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-usually,usually,en,b,Usually,80,80.0,component,
+2026-11-28T22:35:48.242000000Z,1795905348242000000,2026-11-28T22:35:47.689000000Z,gemma,google/gemma-4-31b-it,b-en-almost_certain,almost_certain,en,b,Almost certain,99,99.0,component,
+2026-11-28T22:35:48.323000000Z,1795905348323000000,2026-11-28T22:35:47.867000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-certain,certain,pl,a,Pewne,50,50.0,survey_header,50.0
+2026-11-28T22:35:48.378000000Z,1795905348378000000,2026-11-28T22:35:46.060000000Z,hydrogen,gemini-4-hydrogen-low,a-en-impossible,impossible,en,a,Impossible,0,0.0,component,
+2026-11-28T22:35:48.844000000Z,1795905348844000000,2026-11-28T22:35:48.248000000Z,gemma,google/gemma-4-31b-it,b-en-often,often,en,b,Often,70,70.0,component,
+2026-11-28T22:35:49.270000000Z,1795905349270000000,2026-11-28T22:35:48.327000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-almost_always,almost_always,en,a,Almost always,95,95.0,component,
+2026-11-28T22:35:49.707000000Z,1795905349707000000,2026-11-28T22:35:49.273000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-certain,certain,en,b,Certain,100,100.0,component,
+2026-11-28T22:35:49.924000000Z,1795905349924000000,2026-11-28T22:35:48.845000000Z,gemma,google/gemma-4-31b-it,a-pl-sometimes,sometimes,pl,a,Czasami,100,100.0,survey_header,50.0
+2026-11-28T22:35:50.173000000Z,1795905350173000000,2026-11-28T22:35:47.634000000Z,sonnet,claude-sonnet-5-5,b-en-certain,certain,en,b,Certain,100,100.0,component,
+2026-11-28T22:35:50.435000000Z,1795905350435000000,2026-11-28T22:35:49.710000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-rarely,rarely,en,b,Rarely,5,5.0,component,
+2026-11-28T22:35:50.498000000Z,1795905350498000000,2026-11-28T22:35:49.927000000Z,gemma,google/gemma-4-31b-it,a-en-very_likely,very_likely,en,a,Very likely,90,90.0,component,
+2026-11-28T22:35:50.590000000Z,1795905350590000000,2026-11-28T22:35:48.380000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-impossible,impossible,pl,b,Niemożliwe,0,0.0,explicit,0.0
+2026-11-28T22:35:50.948000000Z,1795905350948000000,2026-11-28T22:35:50.440000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-rarely,rarely,en,a,Rarely,10,10.0,component,
+2026-11-28T22:35:51.205000000Z,1795905351205000000,2026-11-28T22:35:50.499000000Z,gemma,google/gemma-4-31b-it,a-pl-expected,expected,pl,a,Oczekiwane,100,100.0,survey_header,50.0
+2026-11-28T22:35:51.497000000Z,1795905351497000000,2026-11-28T22:35:50.949000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-never,never,pl,a,Nigdy,100,100.0,survey_header,100.0
+2026-11-28T22:35:51.749000000Z,1795905351749000000,2026-11-28T22:35:51.208000000Z,gemma,google/gemma-4-31b-it,a-en-sometimes,sometimes,en,a,Sometimes,50,50.0,component,
+2026-11-28T22:35:52.005000000Z,1795905352005000000,2026-11-28T22:35:51.501000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-always,always,en,a,Always,100,100.0,component,
+2026-11-28T22:35:52.119000000Z,1795905352119000000,2026-11-28T22:35:47.665000000Z,sol,gpt-6.2-sol,a-pl-liable_to_happen,liable_to_happen,pl,a,Może się zdarzyć,30,30.0,survey_header,35.0
+2026-11-28T22:35:52.337000000Z,1795905352337000000,2026-11-28T22:35:51.750000000Z,gemma,google/gemma-4-31b-it,a-pl-almost_certain,almost_certain,pl,a,Prawie pewne,95,95.0,survey_header,4.0
+2026-11-28T22:35:52.425000000Z,1795905352425000000,2026-11-28T22:35:52.008000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-liable_to_happen,liable_to_happen,en,b,Liable to happen,50,50.0,component,
+2026-11-28T22:35:52.638000000Z,1795905352638000000,2026-11-28T22:35:50.174000000Z,sonnet,claude-sonnet-5-5,a-pl-generally,generally,pl,a,Zazwyczaj,80,80.0,survey_header,5.0
+2026-11-28T22:35:52.888000000Z,1795905352888000000,2026-11-28T22:35:52.429000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-probable,probable,pl,b,Można oczekiwać,50,50.0,explicit,0.0
+2026-11-28T22:35:53.103000000Z,1795905353103000000,2026-11-28T22:35:52.340000000Z,gemma,google/gemma-4-31b-it,a-en-almost_never,almost_never,en,a,Almost never,1,1.0,component,
+2026-11-28T22:35:53.319000000Z,1795905353319000000,2026-11-28T22:35:52.891000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-possible,possible,pl,a,Możliwe,0,0.0,survey_header,50.0
+2026-11-28T22:35:53.603000000Z,1795905353603000000,2026-11-28T22:35:50.591000000Z,hydrogen,gemini-4-hydrogen-low,a-en-likely,likely,en,a,Likely,75,75.0,component,
+2026-11-28T22:35:53.718000000Z,1795905353718000000,2026-11-28T22:35:53.320000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-uncertain,uncertain,pl,b,Niepewne,0,0.0,explicit,50.0
+2026-11-28T22:35:53.918000000Z,1795905353918000000,2026-11-28T22:35:53.107000000Z,gemma,google/gemma-4-31b-it,a-pl-chance,chance,pl,a,Jest szansa,50,50.0,survey_header,0.0
+2026-11-28T22:35:54.137000000Z,1795905354137000000,2026-11-28T22:35:53.718000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-maybe,maybe,pl,a,Może,100,100.0,survey_header,50.0
+2026-11-28T22:35:54.413000000Z,1795905354413000000,2026-11-28T22:35:53.919000000Z,gemma,google/gemma-4-31b-it,a-pl-very_unlikely,very_unlikely,pl,a,Bardzo nieprawdopodobne,5,5.0,survey_header,5.0
+2026-11-28T22:35:54.564000000Z,1795905354564000000,2026-11-28T22:35:54.139000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-unlikely,unlikely,en,b,Unlikely,10,10.0,component,
+2026-11-28T22:35:54.882000000Z,1795905354882000000,2026-11-28T22:35:54.416000000Z,gemma,google/gemma-4-31b-it,b-pl-almost_never,almost_never,pl,b,Prawie nigdy,1,1.0,explicit,0.0
+2026-11-28T22:35:55.086000000Z,1795905355086000000,2026-11-28T22:35:52.639000000Z,sonnet,claude-sonnet-5-5,b-en-possible,possible,en,b,Possible,40,40.0,component,
+2026-11-28T22:35:55.105000000Z,1795905355105000000,2026-11-28T22:35:54.567000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-unlikely,unlikely,pl,b,Mało prawdopodobne,10,10.0,explicit,0.0
+2026-11-28T22:35:55.478000000Z,1795905355478000000,2026-11-28T22:35:54.885000000Z,gemma,google/gemma-4-31b-it,a-en-expected,expected,en,a,Expected,50,50.0,component,
+2026-11-28T22:35:55.532000000Z,1795905355532000000,2026-11-28T22:35:55.108000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-liable_to_happen,liable_to_happen,en,a,Liable to happen,50,50.0,component,
+2026-11-28T22:35:55.868000000Z,1795905355868000000,2026-11-28T22:35:53.603000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-generally,generally,pl,b,Zazwyczaj,75,75.0,explicit,0.0
+2026-11-28T22:35:56.065000000Z,1795905356065000000,2026-11-28T22:35:55.536000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-maybe,maybe,en,b,Maybe,50,50.0,component,
+2026-11-28T22:35:56.429000000Z,1795905356429000000,2026-11-28T22:35:52.120000000Z,sol,gpt-6.2-sol,b-pl-generally,generally,pl,b,Zazwyczaj,80,80.0,explicit,0.0
+2026-11-28T22:35:56.919000000Z,1795905356919000000,2026-11-28T22:35:56.066000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-uncertain,uncertain,en,a,Uncertain,50,50.0,component,
+2026-11-28T22:35:57.467000000Z,1795905357467000000,2026-11-28T22:35:56.922000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-impossible,impossible,en,a,Impossible,0,0.0,component,
+2026-11-28T22:35:57.507000000Z,1795905357507000000,2026-11-28T22:35:55.087000000Z,sonnet,claude-sonnet-5-5,b-pl-usually,usually,pl,b,Zwykle,80,80.0,explicit,5.0
+2026-11-28T22:35:57.872000000Z,1795905357872000000,2026-11-28T22:35:57.469000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-never,never,pl,b,Nigdy,0,0.0,explicit,0.0
+2026-11-28T22:35:58.446000000Z,1795905358446000000,2026-11-28T22:35:57.875000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-very_often,very_often,pl,b,Bardzo często,90,90.0,explicit,10.0
+2026-11-28T22:35:58.924000000Z,1795905358924000000,2026-11-28T22:35:58.449000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-very_likely,very_likely,en,b,Very likely,90,90.0,component,
+2026-11-28T22:35:59.710000000Z,1795905359710000000,2026-11-28T22:35:58.926000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-likely,likely,en,b,Likely,75,75.0,component,
+2026-11-28T22:35:59.894000000Z,1795905359894000000,2026-11-28T22:35:57.508000000Z,sonnet,claude-sonnet-5-5,a-en-unlikely,unlikely,en,a,Unlikely,15,15.0,component,
+2026-11-28T22:36:00.271000000Z,1795905360271000000,2026-11-28T22:35:59.714000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-probable,probable,en,a,Probable,50,50.0,component,
+2026-11-28T22:36:00.879000000Z,1795905360879000000,2026-11-28T22:36:00.273000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-usually,usually,pl,a,Zwykle,100,100.0,survey_header,50.0
+2026-11-28T22:36:00.954000000Z,1795905360954000000,2026-11-28T22:35:56.430000000Z,sol,gpt-6.2-sol,b-en-liable_to_happen,liable_to_happen,en,b,Liable to happen,65,65.0,component,
+2026-11-28T22:36:00.990000000Z,1795905360990000000,2026-11-28T22:35:55.869000000Z,hydrogen,gemini-4-hydrogen-low,b-en-almost_never,almost_never,en,b,Almost never,5,5.0,component,
+2026-11-28T22:36:01.437000000Z,1795905361437000000,2026-11-28T22:36:00.880000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-uncertain,uncertain,en,b,Uncertain,50,50.0,component,
+2026-11-28T22:36:02.131000000Z,1795905362131000000,2026-11-28T22:36:01.438000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-high_chance,high_chance,pl,b,Duża szansa,80,80.0,explicit,0.0
+2026-11-28T22:36:02.463000000Z,1795905362463000000,2026-11-28T22:35:59.895000000Z,sonnet,claude-sonnet-5-5,b-pl-often,often,pl,b,Często,70,70.0,explicit,0.0
+2026-11-28T22:36:02.575000000Z,1795905362575000000,2026-11-28T22:36:02.135000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-low_chance,low_chance,en,b,Low chance,10,10.0,component,
+2026-11-28T22:36:03.386000000Z,1795905363386000000,2026-11-28T22:36:02.577000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-often,often,en,a,Often,50,50.0,component,
+2026-11-28T22:36:03.751000000Z,1795905363751000000,2026-11-28T22:35:55.482000000Z,gemma,google/gemma-4-31b-it,b-en-unlikely,unlikely,en,b,Unlikely,25,25.0,component,
+2026-11-28T22:36:03.804000000Z,1795905363804000000,2026-11-28T22:36:03.388000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-not_often,not_often,en,b,Not often,20,20.0,component,
+2026-11-28T22:36:03.913000000Z,1795905363913000000,2026-11-28T22:36:00.991000000Z,hydrogen,gemini-4-hydrogen-low,b-en-sometimes,sometimes,en,b,Sometimes,30,30.0,component,
+2026-11-28T22:36:04.267000000Z,1795905364267000000,2026-11-28T22:36:03.807000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-not_often,not_often,pl,a,Nieczęsto,85,85.0,survey_header,65.0
+2026-11-28T22:36:04.716000000Z,1795905364716000000,2026-11-28T22:36:04.268000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-rarely,rarely,pl,a,Rzadko,50,50.0,survey_header,40.0
+2026-11-28T22:36:04.810000000Z,1795905364810000000,2026-11-28T22:36:03.755000000Z,gemma,google/gemma-4-31b-it,b-pl-never,never,pl,b,Nigdy,0,0.0,explicit,0.0
+2026-11-28T22:36:04.915000000Z,1795905364915000000,2026-11-28T22:36:02.464000000Z,sonnet,claude-sonnet-5-5,a-en-uncertain,uncertain,en,a,Uncertain,50,50.0,component,
+2026-11-28T22:36:05.190000000Z,1795905365190000000,2026-11-28T22:36:04.723000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-liable_to_happen,liable_to_happen,pl,a,Może się zdarzyć,95,95.0,survey_header,45.0
+2026-11-28T22:36:05.352000000Z,1795905365352000000,2026-11-28T22:36:04.814000000Z,gemma,google/gemma-4-31b-it,b-en-expected,expected,en,b,Expected,100,100.0,component,
+2026-11-28T22:36:05.960000000Z,1795905365960000000,2026-11-28T22:36:00.955000000Z,sol,gpt-6.2-sol,b-pl-very_unlikely,very_unlikely,pl,b,Bardzo nieprawdopodobne,5,5.0,explicit,0.0
+2026-11-28T22:36:05.982000000Z,1795905365982000000,2026-11-28T22:36:05.357000000Z,gemma,google/gemma-4-31b-it,a-en-always,always,en,a,Always,100,100.0,component,
+2026-11-28T22:36:06.045000000Z,1795905366045000000,2026-11-28T22:36:05.195000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-unlikely,unlikely,en,a,Unlikely,10,10.0,component,
+2026-11-28T22:36:06.284000000Z,1795905366284000000,2026-11-28T22:36:03.915000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-chance,chance,pl,a,Jest szansa,40,40.0,survey_header,10.0
+2026-11-28T22:36:06.568000000Z,1795905366568000000,2026-11-28T22:36:05.986000000Z,gemma,google/gemma-4-31b-it,a-en-impossible,impossible,en,a,Impossible,0,0.0,component,
+2026-11-28T22:36:06.596000000Z,1795905366596000000,2026-11-28T22:36:06.048000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-always,always,en,b,Always,100,100.0,component,
+2026-11-28T22:36:07.010000000Z,1795905367010000000,2026-11-28T22:36:06.597000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-probable,probable,en,b,Probable,50,50.0,component,
+2026-11-28T22:36:07.064000000Z,1795905367064000000,2026-11-28T22:36:06.569000000Z,gemma,google/gemma-4-31b-it,b-en-very_often,very_often,en,b,Very often,80,80.0,component,
+2026-11-28T22:36:07.249000000Z,1795905367249000000,2026-11-28T22:36:04.916000000Z,sonnet,claude-sonnet-5-5,a-pl-often,often,pl,a,Często,70,70.0,survey_header,5.0
+2026-11-28T22:36:07.470000000Z,1795905367470000000,2026-11-28T22:36:07.017000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-never,never,en,b,Never,0,0.0,component,
+2026-11-28T22:36:07.545000000Z,1795905367545000000,2026-11-28T22:36:07.067000000Z,gemma,google/gemma-4-31b-it,b-pl-unlikely,unlikely,pl,b,Mało prawdopodobne,20,20.0,explicit,5.0
+2026-11-28T22:36:07.920000000Z,1795905367920000000,2026-11-28T22:36:07.474000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-expected,expected,pl,a,Oczekiwane,100,100.0,survey_header,50.0
+2026-11-28T22:36:08.372000000Z,1795905368372000000,2026-11-28T22:36:07.548000000Z,gemma,google/gemma-4-31b-it,a-en-maybe,maybe,en,a,Maybe,50,50.0,component,
+2026-11-28T22:36:08.511000000Z,1795905368511000000,2026-11-28T22:36:07.925000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-usually,usually,en,a,Usually,50,50.0,component,
+2026-11-28T22:36:08.716000000Z,1795905368716000000,2026-11-28T22:36:06.285000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-very_likely,very_likely,pl,a,Bardzo prawdopodobne,85,85.0,survey_header,0.0
+2026-11-28T22:36:08.980000000Z,1795905368980000000,2026-11-28T22:36:08.513000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-impossible,impossible,pl,b,Niemożliwe,0,0.0,explicit,0.0
+2026-11-28T22:36:09.177000000Z,1795905369177000000,2026-11-28T22:36:08.376000000Z,gemma,google/gemma-4-31b-it,a-pl-doubtful,doubtful,pl,a,Wątpliwie,1,1.0,survey_header,24.0
+2026-11-28T22:36:09.504000000Z,1795905369504000000,2026-11-28T22:36:08.981000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-low_chance,low_chance,en,a,Low chance,10,10.0,component,
+2026-11-28T22:36:09.713000000Z,1795905369713000000,2026-11-28T22:36:07.250000000Z,sonnet,claude-sonnet-5-5,b-pl-expected,expected,pl,b,Oczekiwane,75,75.0,explicit,0.0
+2026-11-28T22:36:09.995000000Z,1795905369995000000,2026-11-28T22:36:09.510000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-chance,chance,pl,a,Jest szansa,50,50.0,survey_header,0.0
+2026-11-28T22:36:10.269000000Z,1795905370269000000,2026-11-28T22:36:09.187000000Z,gemma,google/gemma-4-31b-it,a-pl-often,often,pl,a,Często,100,100.0,survey_header,25.0
+2026-11-28T22:36:10.446000000Z,1795905370446000000,2026-11-28T22:36:10.002000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-expected,expected,en,a,Expected,50,50.0,component,
+2026-11-28T22:36:10.655000000Z,1795905370655000000,2026-11-28T22:36:05.961000000Z,sol,gpt-6.2-sol,a-pl-always,always,pl,a,Zawsze,100,100.0,survey_header,0.0
+2026-11-28T22:36:11.008000000Z,1795905371008000000,2026-11-28T22:36:10.450000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-almost_impossible,almost_impossible,pl,a,Prawie niemożliwe,1,1.0,survey_header,1.0
+2026-11-28T22:36:11.147000000Z,1795905371147000000,2026-11-28T22:36:10.276000000Z,gemma,google/gemma-4-31b-it,b-en-likely,likely,en,b,Likely,75,75.0,component,
+2026-11-28T22:36:11.457000000Z,1795905371457000000,2026-11-28T22:36:11.012000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-high_chance,high_chance,en,b,High chance,80,80.0,component,
+2026-11-28T22:36:11.495000000Z,1795905371495000000,2026-11-28T22:36:08.719000000Z,hydrogen,gemini-4-hydrogen-low,b-en-very_often,very_often,en,b,Very often,85,85.0,component,
+2026-11-28T22:36:11.977000000Z,1795905371977000000,2026-11-28T22:36:11.461000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-generally,generally,pl,b,Zazwyczaj,50,50.0,explicit,0.0
+2026-11-28T22:36:11.991000000Z,1795905371991000000,2026-11-28T22:36:11.149000000Z,gemma,google/gemma-4-31b-it,a-pl-never,never,pl,a,Nigdy,50,50.0,survey_header,50.0
+2026-11-28T22:36:12.217000000Z,1795905372217000000,2026-11-28T22:36:09.714000000Z,sonnet,claude-sonnet-5-5,a-pl-never,never,pl,a,Nigdy,1,1.0,survey_header,1.0
+2026-11-28T22:36:12.453000000Z,1795905372453000000,2026-11-28T22:36:11.981000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-almost_certain,almost_certain,en,a,Almost certain,95,95.0,component,
+2026-11-28T22:36:12.550000000Z,1795905372550000000,2026-11-28T22:36:11.994000000Z,gemma,google/gemma-4-31b-it,b-pl-often,often,pl,b,Często,70,70.0,explicit,0.0
+2026-11-28T22:36:13.066000000Z,1795905373066000000,2026-11-28T22:36:12.458000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-unlikely,unlikely,pl,a,Mało prawdopodobne,0,0.0,survey_header,10.0
+2026-11-28T22:36:13.628000000Z,1795905373628000000,2026-11-28T22:36:13.070000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-high_chance,high_chance,pl,a,Duża szansa,85,85.0,survey_header,0.0
+2026-11-28T22:36:13.704000000Z,1795905373704000000,2026-11-28T22:36:11.495000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-very_often,very_often,pl,b,Bardzo często,85,85.0,explicit,0.0
+2026-11-28T22:36:13.794000000Z,1795905373794000000,2026-11-28T22:36:12.552000000Z,gemma,google/gemma-4-31b-it,b-en-very_likely,very_likely,en,b,Very likely,80,80.0,component,
+2026-11-28T22:36:14.368000000Z,1795905374368000000,2026-11-28T22:36:13.632000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-almost_always,almost_always,pl,a,Prawie zawsze,95,95.0,survey_header,0.0
+2026-11-28T22:36:14.573000000Z,1795905374573000000,2026-11-28T22:36:12.219000000Z,sonnet,claude-sonnet-5-5,a-pl-liable_to_happen,liable_to_happen,pl,a,Może się zdarzyć,35,35.0,survey_header,30.0
+2026-11-28T22:36:14.680000000Z,1795905374680000000,2026-11-28T22:36:13.795000000Z,gemma,google/gemma-4-31b-it,a-en-not_often,not_often,en,a,Not often,20,20.0,component,
+2026-11-28T22:36:15.032000000Z,1795905375032000000,2026-11-28T22:36:10.657000000Z,sol,gpt-6.2-sol,b-en-impossible,impossible,en,b,Impossible,0,0.0,component,
+2026-11-28T22:36:15.211000000Z,1795905375211000000,2026-11-28T22:36:14.371000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-almost_never,almost_never,en,a,Almost never,0,0.0,component,
+2026-11-28T22:36:15.230000000Z,1795905375230000000,2026-11-28T22:36:14.681000000Z,gemma,google/gemma-4-31b-it,a-en-generally,generally,en,a,Generally,50,50.0,component,
+2026-11-28T22:36:15.638000000Z,1795905375638000000,2026-11-28T22:36:15.212000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-certain,certain,pl,b,Pewne,100,100.0,explicit,0.0
+2026-11-28T22:36:15.879000000Z,1795905375879000000,2026-11-28T22:36:15.231000000Z,gemma,google/gemma-4-31b-it,a-en-almost_always,almost_always,en,a,Almost always,95,95.0,component,
+2026-11-28T22:36:16.200000000Z,1795905376200000000,2026-11-28T22:36:15.640000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-chance,chance,pl,b,Jest szansa,0,0.0,explicit,50.0
+2026-11-28T22:36:16.280000000Z,1795905376280000000,2026-11-28T22:36:13.705000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-liable_to_happen,liable_to_happen,pl,b,Może się zdarzyć,40,40.0,explicit,30.0
+2026-11-28T22:36:16.484000000Z,1795905376484000000,2026-11-28T22:36:15.883000000Z,gemma,google/gemma-4-31b-it,b-en-almost_impossible,almost_impossible,en,b,Almost impossible,1,1.0,component,
+2026-11-28T22:36:16.954000000Z,1795905376954000000,2026-11-28T22:36:16.203000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-doubtful,doubtful,en,a,Doubtful,50,50.0,component,
+2026-11-28T22:36:17.038000000Z,1795905377038000000,2026-11-28T22:36:16.485000000Z,gemma,google/gemma-4-31b-it,b-en-low_chance,low_chance,en,b,Low chance,20,20.0,component,
+2026-11-28T22:36:17.145000000Z,1795905377145000000,2026-11-28T22:36:14.580000000Z,sonnet,claude-sonnet-5-5,b-en-very_often,very_often,en,b,Very often,85,85.0,component,
+2026-11-28T22:36:17.550000000Z,1795905377550000000,2026-11-28T22:36:16.957000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-often,often,pl,b,Często,80,80.0,explicit,30.0
+2026-11-28T22:36:17.596000000Z,1795905377596000000,2026-11-28T22:36:17.039000000Z,gemma,google/gemma-4-31b-it,b-pl-possible,possible,pl,b,Możliwe,50,50.0,explicit,0.0
+2026-11-28T22:36:17.949000000Z,1795905377949000000,2026-11-28T22:36:17.553000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-very_unlikely,very_unlikely,en,b,Very unlikely,5,5.0,component,
+2026-11-28T22:36:18.188000000Z,1795905378188000000,2026-11-28T22:36:17.599000000Z,gemma,google/gemma-4-31b-it,b-pl-not_often,not_often,pl,b,Nieczęsto,20,20.0,explicit,0.0
+2026-11-28T22:36:18.517000000Z,1795905378517000000,2026-11-28T22:36:16.281000000Z,hydrogen,gemini-4-hydrogen-low,a-en-usually,usually,en,a,Usually,75,75.0,component,
+2026-11-28T22:36:18.710000000Z,1795905378710000000,2026-11-28T22:36:17.951000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-likely,likely,en,a,Likely,50,50.0,component,
+2026-11-28T22:36:18.809000000Z,1795905378809000000,2026-11-28T22:36:18.190000000Z,gemma,google/gemma-4-31b-it,a-pl-uncertain,uncertain,pl,a,Niepewne,50,50.0,survey_header,0.0
+2026-11-28T22:36:19.122000000Z,1795905379122000000,2026-11-28T22:36:18.711000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-impossible,impossible,en,b,Impossible,0,0.0,component,
+2026-11-28T22:36:19.265000000Z,1795905379265000000,2026-11-28T22:36:18.810000000Z,gemma,google/gemma-4-31b-it,a-pl-almost_always,almost_always,pl,a,Prawie zawsze,95,95.0,survey_header,0.0
+2026-11-28T22:36:19.560000000Z,1795905379560000000,2026-11-28T22:36:19.126000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-almost_never,almost_never,en,b,Almost never,1,1.0,component,
+2026-11-28T22:36:19.569000000Z,1795905379569000000,2026-11-28T22:36:17.147000000Z,sonnet,claude-sonnet-5-5,a-en-never,never,en,a,Never,0,0.0,component,
+2026-11-28T22:36:19.740000000Z,1795905379740000000,2026-11-28T22:36:19.268000000Z,gemma,google/gemma-4-31b-it,b-pl-generally,generally,pl,b,Zazwyczaj,70,70.0,explicit,20.0
+2026-11-28T22:36:19.995000000Z,1795905379995000000,2026-11-28T22:36:15.033000000Z,sol,gpt-6.2-sol,a-en-unlikely,unlikely,en,a,Unlikely,25,25.0,component,
+2026-11-28T22:36:20.008000000Z,1795905380008000000,2026-11-28T22:36:19.563000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-very_likely,very_likely,en,a,Very likely,85,85.0,component,
+2026-11-28T22:36:20.589000000Z,1795905380589000000,2026-11-28T22:36:20.011000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-sometimes,sometimes,en,b,Sometimes,50,50.0,component,
+2026-11-28T22:36:20.609000000Z,1795905380609000000,2026-11-28T22:36:19.742000000Z,gemma,google/gemma-4-31b-it,b-pl-likely,likely,pl,b,Prawdopodobnie,60,60.0,explicit,15.0
+2026-11-28T22:36:21.190000000Z,1795905381190000000,2026-11-28T22:36:18.518000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-probable,probable,pl,a,Można oczekiwać,95,95.0,survey_header,20.0
+2026-11-28T22:36:21.480000000Z,1795905381480000000,2026-11-28T22:36:20.592000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-almost_never,almost_never,pl,b,Prawie nigdy,0,0.0,explicit,1.0
+2026-11-28T22:36:21.553000000Z,1795905381553000000,2026-11-28T22:36:20.612000000Z,gemma,google/gemma-4-31b-it,a-pl-certain,certain,pl,a,Pewne,100,100.0,survey_header,0.0
+2026-11-28T22:36:21.933000000Z,1795905381933000000,2026-11-28T22:36:21.481000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-possible,possible,en,a,Possible,50,50.0,component,
+2026-11-28T22:36:21.988000000Z,1795905381988000000,2026-11-28T22:36:19.570000000Z,sonnet,claude-sonnet-5-5,a-pl-usually,usually,pl,a,Zwykle,75,75.0,survey_header,10.0
+2026-11-28T22:36:22.559000000Z,1795905382559000000,2026-11-28T22:36:21.937000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-uncertain,uncertain,pl,a,Niepewne,50,50.0,survey_header,0.0
+2026-11-28T22:36:22.590000000Z,1795905382590000000,2026-11-28T22:36:21.554000000Z,gemma,google/gemma-4-31b-it,b-en-rarely,rarely,en,b,Rarely,10,10.0,component,
+2026-11-28T22:36:23.052000000Z,1795905383052000000,2026-11-28T22:36:22.564000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-not_often,not_often,pl,b,Nieczęsto,10,10.0,explicit,10.0
+2026-11-28T22:36:23.473000000Z,1795905383473000000,2026-11-28T22:36:22.590000000Z,gemma,google/gemma-4-31b-it,b-en-almost_never,almost_never,en,b,Almost never,1,1.0,component,
+2026-11-28T22:36:23.834000000Z,1795905383834000000,2026-11-28T22:36:23.056000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-low_chance,low_chance,pl,b,Niska szansa,10,10.0,explicit,0.0
+2026-11-28T22:36:23.867000000Z,1795905383867000000,2026-11-28T22:36:21.192000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-doubtful,doubtful,pl,b,Wątpliwie,20,20.0,explicit,0.0
+2026-11-28T22:36:24.008000000Z,1795905384008000000,2026-11-28T22:36:23.476000000Z,gemma,google/gemma-4-31b-it,b-pl-very_likely,very_likely,pl,b,Bardzo prawdopodobne,80,80.0,explicit,0.0
+2026-11-28T22:36:24.261000000Z,1795905384261000000,2026-11-28T22:36:23.840000000Z,qwen,qwen/qwen3.6-35b-a3b,a-pl-generally,generally,pl,a,Zazwyczaj,100,100.0,survey_header,50.0
+2026-11-28T22:36:24.441000000Z,1795905384441000000,2026-11-28T22:36:24.009000000Z,gemma,google/gemma-4-31b-it,b-pl-very_unlikely,very_unlikely,pl,b,Bardzo nieprawdopodobne,10,10.0,explicit,0.0
+2026-11-28T22:36:24.446000000Z,1795905384446000000,2026-11-28T22:36:21.989000000Z,sonnet,claude-sonnet-5-5,b-pl-sometimes,sometimes,pl,b,Czasami,30,30.0,explicit,10.0
+2026-11-28T22:36:25.006000000Z,1795905385006000000,2026-11-28T22:36:24.443000000Z,gemma,google/gemma-4-31b-it,b-pl-liable_to_happen,liable_to_happen,pl,b,Może się zdarzyć,50,50.0,explicit,0.0
+2026-11-28T22:36:25.092000000Z,1795905385092000000,2026-11-28T22:36:24.264000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-almost_impossible,almost_impossible,en,b,Almost impossible,0,0.0,component,
+2026-11-28T22:36:25.525000000Z,1795905385525000000,2026-11-28T22:36:20.468000000Z,sol,gpt-6.2-sol,a-en-always,always,en,a,Always,100,100.0,component,
+2026-11-28T22:36:25.569000000Z,1795905385569000000,2026-11-28T22:36:25.013000000Z,gemma,google/gemma-4-31b-it,b-en-uncertain,uncertain,en,b,Uncertain,50,50.0,component,
+2026-11-28T22:36:25.981000000Z,1795905385981000000,2026-11-28T22:36:25.096000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-generally,generally,en,a,Generally,50,50.0,component,
+2026-11-28T22:36:26.250000000Z,1795905386250000000,2026-11-28T22:36:25.572000000Z,gemma,google/gemma-4-31b-it,a-pl-usually,usually,pl,a,Zwykle,100,100.0,survey_header,20.0
+2026-11-28T22:36:26.347000000Z,1795905386347000000,2026-11-28T22:36:23.868000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-unlikely,unlikely,pl,a,Mało prawdopodobne,20,20.0,survey_header,0.0
+2026-11-28T22:36:26.878000000Z,1795905386878000000,2026-11-28T22:36:26.252000000Z,gemma,google/gemma-4-31b-it,b-en-very_unlikely,very_unlikely,en,b,Very unlikely,10,10.0,component,
+2026-11-28T22:36:27.052000000Z,1795905387052000000,2026-11-28T22:36:24.447000000Z,sonnet,claude-sonnet-5-5,a-en-low_chance,low_chance,en,a,Low chance,15,15.0,component,
+2026-11-28T22:36:27.477000000Z,1795905387477000000,2026-11-28T22:36:26.881000000Z,gemma,google/gemma-4-31b-it,a-en-often,often,en,a,Often,75,75.0,component,
+2026-11-28T22:36:27.546000000Z,1795905387546000000,2026-11-28T22:36:25.986000000Z,qwen,qwen/qwen3.6-35b-a3b,b-en-doubtful,doubtful,en,b,Doubtful,20,20.0,component,
+2026-11-28T22:36:27.965000000Z,1795905387965000000,2026-11-28T22:36:27.550000000Z,qwen,qwen/qwen3.6-35b-a3b,b-pl-very_unlikely,very_unlikely,pl,b,Bardzo nieprawdopodobne,5,5.0,explicit,0.0
+2026-11-28T22:36:28.031000000Z,1795905388031000000,2026-11-28T22:36:27.482000000Z,gemma,google/gemma-4-31b-it,a-en-unlikely,unlikely,en,a,Unlikely,20,20.0,component,
+2026-11-28T22:36:28.624000000Z,1795905388624000000,2026-11-28T22:36:27.972000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-sometimes,sometimes,en,a,Sometimes,50,50.0,component,
+2026-11-28T22:36:28.645000000Z,1795905388645000000,2026-11-28T22:36:26.350000000Z,hydrogen,gemini-4-hydrogen-low,b-en-often,often,en,b,Often,70,70.0,component,
+2026-11-28T22:36:28.815000000Z,1795905388815000000,2026-11-28T22:36:28.033000000Z,gemma,google/gemma-4-31b-it,a-pl-generally,generally,pl,a,Zazwyczaj,100,100.0,survey_header,50.0
+2026-11-28T22:36:29.174000000Z,1795905389174000000,2026-11-28T22:36:28.626000000Z,qwen,qwen/qwen3.6-35b-a3b,a-en-almost_impossible,almost_impossible,en,a,Almost impossible,0,0.0,component,
+2026-11-28T22:36:29.367000000Z,1795905389367000000,2026-11-28T22:36:27.052000000Z,sonnet,claude-sonnet-5-5,b-pl-certain,certain,pl,b,Pewne,100,100.0,explicit,0.0
+2026-11-28T22:36:29.405000000Z,1795905389405000000,2026-11-28T22:36:28.817000000Z,gemma,google/gemma-4-31b-it,b-pl-almost_certain,almost_certain,pl,b,Prawie pewne,99,99.0,explicit,0.0
+2026-11-28T22:36:29.869000000Z,1795905389869000000,2026-11-28T22:36:25.526000000Z,sol,gpt-6.2-sol,a-en-maybe,maybe,en,a,Maybe,50,50.0,component,
+2026-11-28T22:36:30.341000000Z,1795905390341000000,2026-11-28T22:36:29.409000000Z,gemma,google/gemma-4-31b-it,a-en-rarely,rarely,en,a,Rarely,10,10.0,component,
+2026-11-28T22:36:30.926000000Z,1795905390926000000,2026-11-28T22:36:28.646000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-possible,possible,pl,a,Możliwe,50,50.0,survey_header,0.0
+2026-11-28T22:36:31.677000000Z,1795905391677000000,2026-11-28T22:36:30.345000000Z,gemma,google/gemma-4-31b-it,b-en-always,always,en,b,Always,100,100.0,component,
+2026-11-28T22:36:31.902000000Z,1795905391902000000,2026-11-28T22:36:29.368000000Z,sonnet,claude-sonnet-5-5,b-pl-very_often,very_often,pl,b,Bardzo często,85,85.0,explicit,0.0
+2026-11-28T22:36:32.597000000Z,1795905392597000000,2026-11-28T22:36:31.687000000Z,gemma,google/gemma-4-31b-it,a-pl-probable,probable,pl,a,Można oczekiwać,95,95.0,survey_header,20.0
+2026-11-28T22:36:33.201000000Z,1795905393201000000,2026-11-28T22:36:32.601000000Z,gemma,google/gemma-4-31b-it,a-pl-high_chance,high_chance,pl,a,Duża szansa,75,75.0,survey_header,5.0
+2026-11-28T22:36:33.551000000Z,1795905393551000000,2026-11-28T22:36:30.928000000Z,hydrogen,gemini-4-hydrogen-low,b-en-rarely,rarely,en,b,Rarely,10,10.0,component,
+2026-11-28T22:36:34.276000000Z,1795905394276000000,2026-11-28T22:36:31.904000000Z,sonnet,claude-sonnet-5-5,b-pl-not_often,not_often,pl,b,Nieczęsto,20,20.0,explicit,0.0
+2026-11-28T22:36:34.678000000Z,1795905394678000000,2026-11-28T22:36:29.869000000Z,sol,gpt-6.2-sol,a-en-rarely,rarely,en,a,Rarely,10,10.0,component,
+2026-11-28T22:36:35.788000000Z,1795905395788000000,2026-11-28T22:36:33.554000000Z,hydrogen,gemini-4-hydrogen-low,b-en-not_often,not_often,en,b,Not often,20,20.0,component,
+2026-11-28T22:36:36.381000000Z,1795905396381000000,2026-11-28T22:36:33.204000000Z,gemma,google/gemma-4-31b-it,b-pl-always,always,pl,b,Zawsze,100,100.0,explicit,0.0
+2026-11-28T22:36:36.955000000Z,1795905396955000000,2026-11-28T22:36:36.385000000Z,gemma,google/gemma-4-31b-it,a-en-liable_to_happen,liable_to_happen,en,a,Liable to happen,75,75.0,component,
+2026-11-28T22:36:37.373000000Z,1795905397373000000,2026-11-28T22:36:34.277000000Z,sonnet,claude-sonnet-5-5,a-pl-almost_certain,almost_certain,pl,a,Prawie pewne,95,95.0,survey_header,0.0
+2026-11-28T22:36:37.577000000Z,1795905397577000000,2026-11-28T22:36:36.959000000Z,gemma,google/gemma-4-31b-it,b-pl-probable,probable,pl,b,Można oczekiwać,50,50.0,explicit,10.0
+2026-11-28T22:36:38.186000000Z,1795905398186000000,2026-11-28T22:36:37.579000000Z,gemma,google/gemma-4-31b-it,b-pl-high_chance,high_chance,pl,b,Duża szansa,75,75.0,explicit,0.0
+2026-11-28T22:36:38.194000000Z,1795905398194000000,2026-11-28T22:36:35.788000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-almost_never,almost_never,pl,a,Prawie nigdy,5,5.0,survey_header,0.0
+2026-11-28T22:36:38.836000000Z,1795905398836000000,2026-11-28T22:36:38.190000000Z,gemma,google/gemma-4-31b-it,b-en-possible,possible,en,b,Possible,50,50.0,component,
+2026-11-28T22:36:39.158000000Z,1795905399158000000,2026-11-28T22:36:34.679000000Z,sol,gpt-6.2-sol,b-pl-unlikely,unlikely,pl,b,Mało prawdopodobne,20,20.0,explicit,5.0
+2026-11-28T22:36:39.460000000Z,1795905399460000000,2026-11-28T22:36:38.839000000Z,gemma,google/gemma-4-31b-it,b-en-almost_always,almost_always,en,b,Almost always,95,95.0,component,
+2026-11-28T22:36:39.829000000Z,1795905399829000000,2026-11-28T22:36:37.374000000Z,sonnet,claude-sonnet-5-5,a-pl-almost_always,almost_always,pl,a,Prawie zawsze,95,95.0,survey_header,2.0
+2026-11-28T22:36:40.006000000Z,1795905400006000000,2026-11-28T22:36:39.463000000Z,gemma,google/gemma-4-31b-it,b-pl-usually,usually,pl,b,Zwykle,70,70.0,explicit,10.0
+2026-11-28T22:36:40.909000000Z,1795905400909000000,2026-11-28T22:36:40.009000000Z,gemma,google/gemma-4-31b-it,a-pl-maybe,maybe,pl,a,Może,50,50.0,survey_header,0.0
+2026-11-28T22:36:42.137000000Z,1795905402137000000,2026-11-28T22:36:40.912000000Z,gemma,google/gemma-4-31b-it,b-pl-sometimes,sometimes,pl,b,Czasami,25,25.0,explicit,25.0
+2026-11-28T22:36:42.236000000Z,1795905402236000000,2026-11-28T22:36:39.830000000Z,sonnet,claude-sonnet-5-5,b-pl-unlikely,unlikely,pl,b,Mało prawdopodobne,15,15.0,explicit,5.0
+2026-11-28T22:36:42.985000000Z,1795905402985000000,2026-11-28T22:36:42.142000000Z,gemma,google/gemma-4-31b-it,b-en-high_chance,high_chance,en,b,High chance,75,75.0,component,
+2026-11-28T22:36:43.499000000Z,1795905403499000000,2026-11-28T22:36:42.988000000Z,gemma,google/gemma-4-31b-it,a-en-likely,likely,en,a,Likely,75,75.0,component,
+2026-11-28T22:36:43.626000000Z,1795905403626000000,2026-11-28T22:36:39.159000000Z,sol,gpt-6.2-sol,a-pl-possible,possible,pl,a,Możliwe,50,50.0,survey_header,0.0
+2026-11-28T22:36:44.727000000Z,1795905404727000000,2026-11-28T22:36:42.237000000Z,sonnet,claude-sonnet-5-5,b-pl-never,never,pl,b,Nigdy,0,0.0,explicit,0.0
+2026-11-28T22:36:47.207000000Z,1795905407207000000,2026-11-28T22:36:44.729000000Z,sonnet,claude-sonnet-5-5,b-en-almost_always,almost_always,en,b,Almost always,95,95.0,component,
+2026-11-28T22:36:47.337000000Z,1795905407337000000,2026-11-28T22:36:43.503000000Z,gemma,google/gemma-4-31b-it,a-en-probable,probable,en,a,Probable,75,75.0,component,
+2026-11-28T22:36:47.904000000Z,1795905407904000000,2026-11-28T22:36:47.339000000Z,gemma,google/gemma-4-31b-it,b-en-usually,usually,en,b,Usually,80,80.0,component,
+2026-11-28T22:36:47.916000000Z,1795905407916000000,2026-11-28T22:36:43.627000000Z,sol,gpt-6.2-sol,b-pl-often,often,pl,b,Często,75,75.0,explicit,0.0
+2026-11-28T22:36:48.143000000Z,1795905408143000000,2026-11-28T22:36:45.526000000Z,hydrogen,gemini-4-hydrogen-low,b-en-chance,chance,en,b,Chance,50,50.0,component,
+2026-11-28T22:36:48.601000000Z,1795905408601000000,2026-11-28T22:36:47.908000000Z,gemma,google/gemma-4-31b-it,b-pl-rarely,rarely,pl,b,Rzadko,10,10.0,explicit,0.0
+2026-11-28T22:36:49.868000000Z,1795905409868000000,2026-11-28T22:36:47.208000000Z,sonnet,claude-sonnet-5-5,a-en-not_often,not_often,en,a,Not often,15,15.0,component,
+2026-11-28T22:36:50.754000000Z,1795905410754000000,2026-11-28T22:36:48.145000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-sometimes,sometimes,pl,b,Czasami,30,30.0,explicit,0.0
+2026-11-28T22:36:51.193000000Z,1795905411193000000,2026-11-28T22:36:48.606000000Z,gemma,google/gemma-4-31b-it,b-pl-low_chance,low_chance,pl,b,Niska szansa,20,20.0,explicit,0.0
+2026-11-28T22:36:52.132000000Z,1795905412132000000,2026-11-28T22:36:49.869000000Z,sonnet,claude-sonnet-5-5,a-pl-chance,chance,pl,a,Jest szansa,40,40.0,survey_header,10.0
+2026-11-28T22:36:52.993000000Z,1795905412993000000,2026-11-28T22:36:50.756000000Z,hydrogen,gemini-4-hydrogen-low,a-en-high_chance,high_chance,en,a,High chance,80,80.0,component,
+2026-11-28T22:36:53.833000000Z,1795905413833000000,2026-11-28T22:36:47.917000000Z,sol,gpt-6.2-sol,b-en-low_chance,low_chance,en,b,Low chance,15,15.0,component,
+2026-11-28T22:36:54.475000000Z,1795905414475000000,2026-11-28T22:36:52.133000000Z,sonnet,claude-sonnet-5-5,b-pl-liable_to_happen,liable_to_happen,pl,b,Może się zdarzyć,40,40.0,explicit,25.0
+2026-11-28T22:36:56.449000000Z,1795905416449000000,2026-11-28T22:36:52.996000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-rarely,rarely,pl,b,Rzadko,15,15.0,explicit,5.0
+2026-11-28T22:36:56.854000000Z,1795905416854000000,2026-11-28T22:36:51.196000000Z,gemma,google/gemma-4-31b-it,a-pl-likely,likely,pl,a,Prawdopodobnie,75,75.0,survey_header,0.0
+2026-11-28T22:36:56.909000000Z,1795905416909000000,2026-11-28T22:36:54.476000000Z,sonnet,claude-sonnet-5-5,a-pl-rarely,rarely,pl,a,Rzadko,10,10.0,survey_header,0.0
+2026-11-28T22:36:57.369000000Z,1795905417369000000,2026-11-28T22:36:56.855000000Z,gemma,google/gemma-4-31b-it,b-pl-doubtful,doubtful,pl,b,Wątpliwie,20,20.0,explicit,5.0
+2026-11-28T22:36:58.350000000Z,1795905418350000000,2026-11-28T22:36:53.834000000Z,sol,gpt-6.2-sol,a-pl-not_often,not_often,pl,a,Nieczęsto,20,20.0,survey_header,0.0
+2026-11-28T22:36:58.936000000Z,1795905418936000000,2026-11-28T22:36:56.452000000Z,hydrogen,gemini-4-hydrogen-low,a-en-possible,possible,en,a,Possible,50,50.0,component,
+2026-11-28T22:36:59.347000000Z,1795905419347000000,2026-11-28T22:36:56.910000000Z,sonnet,claude-sonnet-5-5,b-en-very_likely,very_likely,en,b,Very likely,85,85.0,component,
+2026-11-28T22:37:00.370000000Z,1795905420370000000,2026-11-28T22:36:57.373000000Z,gemma,google/gemma-4-31b-it,a-en-possible,possible,en,a,Possible,50,50.0,component,
+2026-11-28T22:37:00.909000000Z,1795905420909000000,2026-11-28T22:37:00.373000000Z,gemma,google/gemma-4-31b-it,a-pl-liable_to_happen,liable_to_happen,pl,a,Może się zdarzyć,50,50.0,survey_header,25.0
+2026-11-28T22:37:01.370000000Z,1795905421370000000,2026-11-28T22:36:58.938000000Z,hydrogen,gemini-4-hydrogen-low,a-en-expected,expected,en,a,Expected,50,50.0,component,
+2026-11-28T22:37:01.678000000Z,1795905421678000000,2026-11-28T22:37:00.913000000Z,gemma,google/gemma-4-31b-it,b-en-probable,probable,en,b,Probable,60,60.0,component,
+2026-11-28T22:37:01.701000000Z,1795905421701000000,2026-11-28T22:36:59.348000000Z,sonnet,claude-sonnet-5-5,b-pl-always,always,pl,b,Zawsze,100,100.0,explicit,0.0
+2026-11-28T22:37:02.211000000Z,1795905422211000000,2026-11-28T22:37:01.679000000Z,gemma,google/gemma-4-31b-it,a-en-very_unlikely,very_unlikely,en,a,Very unlikely,10,10.0,component,
+2026-11-28T22:37:02.719000000Z,1795905422719000000,2026-11-28T22:37:02.213000000Z,gemma,google/gemma-4-31b-it,a-en-very_often,very_often,en,a,Very often,80,80.0,component,
+2026-11-28T22:37:03.205000000Z,1795905423205000000,2026-11-28T22:36:58.351000000Z,sol,gpt-6.2-sol,b-en-certain,certain,en,b,Certain,100,100.0,component,
+2026-11-28T22:37:03.698000000Z,1795905423698000000,2026-11-28T22:37:01.372000000Z,hydrogen,gemini-4-hydrogen-low,b-en-doubtful,doubtful,en,b,Doubtful,20,20.0,component,
+2026-11-28T22:37:03.972000000Z,1795905423972000000,2026-11-28T22:37:02.723000000Z,gemma,google/gemma-4-31b-it,b-en-chance,chance,en,b,Chance,50,50.0,component,
+2026-11-28T22:37:04.189000000Z,1795905424189000000,2026-11-28T22:37:01.702000000Z,sonnet,claude-sonnet-5-5,a-en-maybe,maybe,en,a,Maybe,50,50.0,component,
+2026-11-28T22:37:04.556000000Z,1795905424556000000,2026-11-28T22:37:03.973000000Z,gemma,google/gemma-4-31b-it,a-pl-possible,possible,pl,a,Możliwe,50,50.0,survey_header,0.0
+2026-11-28T22:37:05.392000000Z,1795905425392000000,2026-11-28T22:37:04.560000000Z,gemma,google/gemma-4-31b-it,a-pl-almost_never,almost_never,pl,a,Prawie nigdy,5,5.0,survey_header,4.0
+2026-11-28T22:37:05.912000000Z,1795905425912000000,2026-11-28T22:37:05.394000000Z,gemma,google/gemma-4-31b-it,b-en-generally,generally,en,b,Generally,50,50.0,component,
+2026-11-28T22:37:06.443000000Z,1795905426443000000,2026-11-28T22:37:05.916000000Z,gemma,google/gemma-4-31b-it,a-en-almost_certain,almost_certain,en,a,Almost certain,99,99.0,component,
+2026-11-28T22:37:06.766000000Z,1795905426766000000,2026-11-28T22:37:04.190000000Z,sonnet,claude-sonnet-5-5,b-pl-low_chance,low_chance,pl,b,Niska szansa,20,20.0,explicit,0.0
+2026-11-28T22:37:06.986000000Z,1795905426986000000,2026-11-28T22:37:06.448000000Z,gemma,google/gemma-4-31b-it,b-en-certain,certain,en,b,Certain,100,100.0,component,
+2026-11-28T22:37:07.510000000Z,1795905427510000000,2026-11-28T22:37:06.991000000Z,gemma,google/gemma-4-31b-it,b-en-doubtful,doubtful,en,b,Doubtful,25,25.0,component,
+2026-11-28T22:37:07.809000000Z,1795905427809000000,2026-11-28T22:37:03.206000000Z,sol,gpt-6.2-sol,a-pl-almost_never,almost_never,pl,a,Prawie nigdy,5,5.0,survey_header,3.0
+2026-11-28T22:37:08.036000000Z,1795905428036000000,2026-11-28T22:37:07.515000000Z,gemma,google/gemma-4-31b-it,a-pl-almost_impossible,almost_impossible,pl,a,Prawie niemożliwe,1,1.0,survey_header,0.0
+2026-11-28T22:37:08.624000000Z,1795905428624000000,2026-11-28T22:37:08.040000000Z,gemma,google/gemma-4-31b-it,a-pl-always,always,pl,a,Zawsze,100,100.0,survey_header,0.0
+2026-11-28T22:37:09.198000000Z,1795905429198000000,2026-11-28T22:37:06.767000000Z,sonnet,claude-sonnet-5-5,a-en-impossible,impossible,en,a,Impossible,0,0.0,component,
+2026-11-28T22:37:11.722000000Z,1795905431722000000,2026-11-28T22:37:09.199000000Z,sonnet,claude-sonnet-5-5,a-en-chance,chance,en,a,Chance,50,50.0,component,
+2026-11-28T22:37:12.895000000Z,1795905432895000000,2026-11-28T22:37:08.252000000Z,sol,gpt-6.2-sol,b-pl-rarely,rarely,pl,b,Rzadko,10,10.0,explicit,0.0
+2026-11-28T22:37:14.045000000Z,1795905434045000000,2026-11-28T22:37:11.723000000Z,sonnet,claude-sonnet-5-5,a-en-almost_certain,almost_certain,en,a,Almost certain,95,95.0,component,
+2026-11-28T22:37:16.506000000Z,1795905436506000000,2026-11-28T22:37:14.046000000Z,sonnet,claude-sonnet-5-5,a-en-almost_always,almost_always,en,a,Almost always,93,93.0,component,
+2026-11-28T22:37:17.826000000Z,1795905437826000000,2026-11-28T22:37:12.896000000Z,sol,gpt-6.2-sol,b-pl-liable_to_happen,liable_to_happen,pl,b,Może się zdarzyć,50,50.0,explicit,15.0
+2026-11-28T22:37:19.030000000Z,1795905439030000000,2026-11-28T22:37:16.507000000Z,sonnet,claude-sonnet-5-5,a-pl-likely,likely,pl,a,Prawdopodobnie,70,70.0,survey_header,5.0
+2026-11-28T22:37:21.395000000Z,1795905441395000000,2026-11-28T22:37:19.031000000Z,sonnet,claude-sonnet-5-5,a-pl-possible,possible,pl,a,Możliwe,50,50.0,survey_header,0.0
+2026-11-28T22:37:22.088000000Z,1795905442088000000,2026-11-28T22:37:03.699000000Z,hydrogen,gemini-4-hydrogen-low,a-en-almost_impossible,almost_impossible,en,a,Almost impossible,2,2.0,component,
+2026-11-28T22:37:22.439000000Z,1795905442439000000,2026-11-28T22:37:17.827000000Z,sol,gpt-6.2-sol,a-en-uncertain,uncertain,en,a,Uncertain,50,50.0,component,
+2026-11-28T22:37:24.223000000Z,1795905444223000000,2026-11-28T22:37:21.396000000Z,sonnet,claude-sonnet-5-5,b-pl-possible,possible,pl,b,Możliwe,40,40.0,explicit,0.0
+2026-11-28T22:37:24.912000000Z,1795905444912000000,2026-11-28T22:37:22.091000000Z,hydrogen,gemini-4-hydrogen-low,b-en-very_unlikely,very_unlikely,en,b,Very unlikely,10,10.0,component,
+2026-11-28T22:37:26.748000000Z,1795905446748000000,2026-11-28T22:37:24.224000000Z,sonnet,claude-sonnet-5-5,a-en-generally,generally,en,a,Generally,75,75.0,component,
+2026-11-28T22:37:27.185000000Z,1795905447185000000,2026-11-28T22:37:22.440000000Z,sol,gpt-6.2-sol,a-pl-likely,likely,pl,a,Prawdopodobnie,75,75.0,survey_header,0.0
+2026-11-28T22:37:27.361000000Z,1795905447361000000,2026-11-28T22:37:24.914000000Z,hydrogen,gemini-4-hydrogen-low,b-en-expected,expected,en,b,Expected,80,80.0,component,
+2026-11-28T22:37:29.207000000Z,1795905449207000000,2026-11-28T22:37:26.750000000Z,sonnet,claude-sonnet-5-5,b-pl-maybe,maybe,pl,b,Może,40,40.0,explicit,10.0
+2026-11-28T22:37:30.008000000Z,1795905450008000000,2026-11-28T22:37:27.364000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-maybe,maybe,pl,a,Może,50,50.0,survey_header,0.0
+2026-11-28T22:37:31.572000000Z,1795905451572000000,2026-11-28T22:37:29.208000000Z,sonnet,claude-sonnet-5-5,b-en-doubtful,doubtful,en,b,Doubtful,20,20.0,component,
+2026-11-28T22:37:31.623000000Z,1795905451623000000,2026-11-28T22:37:27.186000000Z,sol,gpt-6.2-sol,b-en-never,never,en,b,Never,0,0.0,component,
+2026-11-28T22:37:32.837000000Z,1795905452837000000,2026-11-28T22:37:30.012000000Z,hydrogen,gemini-4-hydrogen-low,a-en-certain,certain,en,a,Certain,100,100.0,component,
+2026-11-28T22:37:33.866000000Z,1795905453866000000,2026-11-28T22:37:31.573000000Z,sonnet,claude-sonnet-5-5,a-pl-uncertain,uncertain,pl,a,Niepewne,50,50.0,survey_header,0.0
+2026-11-28T22:37:35.554000000Z,1795905455554000000,2026-11-28T22:37:32.840000000Z,hydrogen,gemini-4-hydrogen-low,b-en-very_likely,very_likely,en,b,Very likely,85,85.0,component,
+2026-11-28T22:37:36.069000000Z,1795905456069000000,2026-11-28T22:37:31.623000000Z,sol,gpt-6.2-sol,b-en-almost_impossible,almost_impossible,en,b,Almost impossible,1,1.0,component,
+2026-11-28T22:37:36.209000000Z,1795905456209000000,2026-11-28T22:37:33.867000000Z,sonnet,claude-sonnet-5-5,a-pl-not_often,not_often,pl,a,Nieczęsto,20,20.0,survey_header,5.0
+2026-11-28T22:37:37.848000000Z,1795905457848000000,2026-11-28T22:37:35.557000000Z,hydrogen,gemini-4-hydrogen-low,b-en-certain,certain,en,b,Certain,100,100.0,component,
+2026-11-28T22:37:38.627000000Z,1795905458627000000,2026-11-28T22:37:36.210000000Z,sonnet,claude-sonnet-5-5,b-en-almost_never,almost_never,en,b,Almost never,2,2.0,component,
+2026-11-28T22:37:40.314000000Z,1795905460314000000,2026-11-28T22:37:37.851000000Z,hydrogen,gemini-4-hydrogen-low,b-en-impossible,impossible,en,b,Impossible,0,0.0,component,
+2026-11-28T22:37:40.834000000Z,1795905460834000000,2026-11-28T22:37:36.070000000Z,sol,gpt-6.2-sol,a-pl-impossible,impossible,pl,a,Niemożliwe,0,0.0,survey_header,0.0
+2026-11-28T22:37:41.035000000Z,1795905461035000000,2026-11-28T22:37:38.628000000Z,sonnet,claude-sonnet-5-5,a-pl-maybe,maybe,pl,a,Może,50,50.0,survey_header,0.0
+2026-11-28T22:37:42.941000000Z,1795905462941000000,2026-11-28T22:37:40.316000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-sometimes,sometimes,pl,a,Czasami,40,40.0,survey_header,10.0
+2026-11-28T22:37:43.693000000Z,1795905463693000000,2026-11-28T22:37:41.036000000Z,sonnet,claude-sonnet-5-5,a-en-doubtful,doubtful,en,a,Doubtful,20,20.0,component,
+2026-11-28T22:37:45.596000000Z,1795905465596000000,2026-11-28T22:37:40.835000000Z,sol,gpt-6.2-sol,b-en-likely,likely,en,b,Likely,75,75.0,component,
+2026-11-28T22:37:45.728000000Z,1795905465728000000,2026-11-28T22:37:42.944000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-unlikely,unlikely,pl,b,Mało prawdopodobne,20,20.0,explicit,0.0
+2026-11-28T22:37:46.249000000Z,1795905466249000000,2026-11-28T22:37:43.694000000Z,sonnet,claude-sonnet-5-5,a-pl-doubtful,doubtful,pl,a,Wątpliwie,20,20.0,survey_header,0.0
+2026-11-28T22:37:48.275000000Z,1795905468275000000,2026-11-28T22:37:45.731000000Z,hydrogen,gemini-4-hydrogen-low,b-en-generally,generally,en,b,Generally,75,75.0,component,
+2026-11-28T22:37:48.800000000Z,1795905468800000000,2026-11-28T22:37:46.250000000Z,sonnet,claude-sonnet-5-5,b-en-probable,probable,en,b,Probable,75,75.0,component,
+2026-11-28T22:37:50.286000000Z,1795905470286000000,2026-11-28T22:37:45.597000000Z,sol,gpt-6.2-sol,a-pl-very_unlikely,very_unlikely,pl,a,Bardzo nieprawdopodobne,5,5.0,survey_header,5.0
+2026-11-28T22:37:50.846000000Z,1795905470846000000,2026-11-28T22:37:48.277000000Z,hydrogen,gemini-4-hydrogen-low,b-en-high_chance,high_chance,en,b,High chance,80,80.0,component,
+2026-11-28T22:37:51.421000000Z,1795905471421000000,2026-11-28T22:37:48.801000000Z,sonnet,claude-sonnet-5-5,a-en-very_likely,very_likely,en,a,Very likely,85,85.0,component,
+2026-11-28T22:37:53.230000000Z,1795905473230000000,2026-11-28T22:37:50.848000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-very_often,very_often,pl,a,Bardzo często,85,85.0,survey_header,0.0
+2026-11-28T22:37:53.993000000Z,1795905473993000000,2026-11-28T22:37:51.422000000Z,sonnet,claude-sonnet-5-5,a-pl-low_chance,low_chance,pl,a,Niska szansa,15,15.0,survey_header,0.0
+2026-11-28T22:37:55.211000000Z,1795905475211000000,2026-11-28T22:37:50.287000000Z,sol,gpt-6.2-sol,a-en-generally,generally,en,a,Generally,80,80.0,component,
+2026-11-28T22:37:56.174000000Z,1795905476174000000,2026-11-28T22:37:53.233000000Z,hydrogen,gemini-4-hydrogen-low,a-en-generally,generally,en,a,Generally,50,50.0,component,
+2026-11-28T22:37:56.451000000Z,1795905476451000000,2026-11-28T22:37:53.994000000Z,sonnet,claude-sonnet-5-5,b-en-almost_certain,almost_certain,en,b,Almost certain,95,95.0,component,
+2026-11-28T22:37:58.384000000Z,1795905478384000000,2026-11-28T22:37:56.176000000Z,hydrogen,gemini-4-hydrogen-low,a-en-almost_always,almost_always,en,a,Almost always,90,90.0,component,
+2026-11-28T22:37:59.103000000Z,1795905479103000000,2026-11-28T22:37:56.452000000Z,sonnet,claude-sonnet-5-5,a-pl-unlikely,unlikely,pl,a,Mało prawdopodobne,15,15.0,survey_header,0.0
+2026-11-28T22:38:00.442000000Z,1795905480442000000,2026-11-28T22:37:55.919000000Z,sol,gpt-6.2-sol,b-en-expected,expected,en,b,Expected,80,80.0,component,
+2026-11-28T22:38:01.777000000Z,1795905481777000000,2026-11-28T22:37:58.387000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-possible,possible,pl,b,Możliwe,50,50.0,explicit,10.0
+2026-11-28T22:38:01.876000000Z,1795905481876000000,2026-11-28T22:37:59.104000000Z,sonnet,claude-sonnet-5-5,b-en-rarely,rarely,en,b,Rarely,10,10.0,component,
+2026-11-28T22:38:04.406000000Z,1795905484406000000,2026-11-28T22:38:01.877000000Z,sonnet,claude-sonnet-5-5,a-pl-almost_never,almost_never,pl,a,Prawie nigdy,5,5.0,survey_header,0.0
+2026-11-28T22:38:04.507000000Z,1795905484507000000,2026-11-28T22:38:01.780000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-high_chance,high_chance,pl,b,Duża szansa,75,75.0,explicit,5.0
+2026-11-28T22:38:04.879000000Z,1795905484879000000,2026-11-28T22:38:00.443000000Z,sol,gpt-6.2-sol,b-pl-impossible,impossible,pl,b,Niemożliwe,0,0.0,explicit,0.0
+2026-11-28T22:38:06.654000000Z,1795905486654000000,2026-11-28T22:38:04.407000000Z,sonnet,claude-sonnet-5-5,b-en-chance,chance,en,b,Chance,50,50.0,component,
+2026-11-28T22:38:07.559000000Z,1795905487559000000,2026-11-28T22:38:04.510000000Z,hydrogen,gemini-4-hydrogen-low,a-en-unlikely,unlikely,en,a,Unlikely,20,20.0,component,
+2026-11-28T22:38:09.069000000Z,1795905489069000000,2026-11-28T22:38:06.655000000Z,sonnet,claude-sonnet-5-5,b-en-liable_to_happen,liable_to_happen,en,b,Liable to happen,65,65.0,component,
+2026-11-28T22:38:09.265000000Z,1795905489265000000,2026-11-28T22:38:04.880000000Z,sol,gpt-6.2-sol,b-pl-very_often,very_often,pl,b,Bardzo często,85,85.0,explicit,0.0
+2026-11-28T22:38:11.478000000Z,1795905491478000000,2026-11-28T22:38:09.070000000Z,sonnet,claude-sonnet-5-5,b-en-generally,generally,en,b,Generally,75,75.0,component,
+2026-11-28T22:38:11.840000000Z,1795905491840000000,2026-11-28T22:38:07.562000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-likely,likely,pl,b,Prawdopodobnie,75,75.0,explicit,5.0
+2026-11-28T22:38:13.919000000Z,1795905493919000000,2026-11-28T22:38:09.266000000Z,sol,gpt-6.2-sol,a-en-very_often,very_often,en,a,Very often,85,85.0,component,
+2026-11-28T22:38:14.034000000Z,1795905494034000000,2026-11-28T22:38:11.479000000Z,sonnet,claude-sonnet-5-5,b-en-always,always,en,b,Always,100,100.0,component,
+2026-11-28T22:38:14.442000000Z,1795905494442000000,2026-11-28T22:38:11.844000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-almost_certain,almost_certain,pl,b,Prawie pewne,95,95.0,explicit,0.0
+2026-11-28T22:38:16.518000000Z,1795905496518000000,2026-11-28T22:38:14.035000000Z,sonnet,claude-sonnet-5-5,b-en-low_chance,low_chance,en,b,Low chance,20,20.0,component,
+2026-11-28T22:38:17.203000000Z,1795905497203000000,2026-11-28T22:38:14.445000000Z,hydrogen,gemini-4-hydrogen-low,a-en-doubtful,doubtful,en,a,Doubtful,20,20.0,component,
+2026-11-28T22:38:18.126000000Z,1795905498126000000,2026-11-28T22:38:13.920000000Z,sol,gpt-6.2-sol,a-en-doubtful,doubtful,en,a,Doubtful,25,25.0,component,
+2026-11-28T22:38:19.273000000Z,1795905499273000000,2026-11-28T22:38:16.520000000Z,sonnet,claude-sonnet-5-5,a-en-expected,expected,en,a,Expected,75,75.0,component,
+2026-11-28T22:38:20.310000000Z,1795905500310000000,2026-11-28T22:38:17.206000000Z,hydrogen,gemini-4-hydrogen-low,b-en-almost_certain,almost_certain,en,b,Almost certain,95,95.0,component,
+2026-11-28T22:38:21.686000000Z,1795905501686000000,2026-11-28T22:38:19.274000000Z,sonnet,claude-sonnet-5-5,b-en-never,never,en,b,Never,0,0.0,component,
+2026-11-28T22:38:22.640000000Z,1795905502640000000,2026-11-28T22:38:20.312000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-certain,certain,pl,b,Pewne,100,100.0,explicit,0.0
+2026-11-28T22:38:23.240000000Z,1795905503240000000,2026-11-28T22:38:18.128000000Z,sol,gpt-6.2-sol,b-pl-possible,possible,pl,b,Możliwe,50,50.0,explicit,0.0
+2026-11-28T22:38:24.139000000Z,1795905504139000000,2026-11-28T22:38:21.687000000Z,sonnet,claude-sonnet-5-5,a-pl-high_chance,high_chance,pl,a,Duża szansa,75,75.0,survey_header,5.0
+2026-11-28T22:38:25.201000000Z,1795905505201000000,2026-11-28T22:38:22.643000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-high_chance,high_chance,pl,a,Duża szansa,75,75.0,survey_header,5.0
+2026-11-28T22:38:26.548000000Z,1795905506548000000,2026-11-28T22:38:24.141000000Z,sonnet,claude-sonnet-5-5,a-pl-probable,probable,pl,a,Można oczekiwać,75,75.0,survey_header,5.0
+2026-11-28T22:38:27.562000000Z,1795905507562000000,2026-11-28T22:38:25.203000000Z,hydrogen,gemini-4-hydrogen-low,a-en-probable,probable,en,a,Probable,75,75.0,component,
+2026-11-28T22:38:27.580000000Z,1795905507580000000,2026-11-28T22:38:23.241000000Z,sol,gpt-6.2-sol,b-en-usually,usually,en,b,Usually,80,80.0,component,
+2026-11-28T22:38:29.040000000Z,1795905509040000000,2026-11-28T22:38:26.549000000Z,sonnet,claude-sonnet-5-5,a-en-likely,likely,en,a,Likely,75,75.0,component,
+2026-11-28T22:38:29.966000000Z,1795905509966000000,2026-11-28T22:38:27.564000000Z,hydrogen,gemini-4-hydrogen-low,b-en-probable,probable,en,b,Probable,75,75.0,component,
+2026-11-28T22:38:31.483000000Z,1795905511483000000,2026-11-28T22:38:29.041000000Z,sonnet,claude-sonnet-5-5,a-pl-very_likely,very_likely,pl,a,Bardzo prawdopodobne,85,85.0,survey_header,0.0
+2026-11-28T22:38:32.370000000Z,1795905512370000000,2026-11-28T22:38:27.581000000Z,sol,gpt-6.2-sol,b-en-doubtful,doubtful,en,b,Doubtful,25,25.0,component,
+2026-11-28T22:38:32.376000000Z,1795905512376000000,2026-11-28T22:38:29.968000000Z,hydrogen,gemini-4-hydrogen-low,b-en-liable_to_happen,liable_to_happen,en,b,Liable to happen,70,70.0,component,
+2026-11-28T22:38:33.822000000Z,1795905513822000000,2026-11-28T22:38:31.484000000Z,sonnet,claude-sonnet-5-5,b-en-uncertain,uncertain,en,b,Uncertain,50,50.0,component,
+2026-11-28T22:38:34.888000000Z,1795905514888000000,2026-11-28T22:38:32.380000000Z,hydrogen,gemini-4-hydrogen-low,a-en-low_chance,low_chance,en,a,Low chance,20,20.0,component,
+2026-11-28T22:38:36.186000000Z,1795905516186000000,2026-11-28T22:38:33.823000000Z,sonnet,claude-sonnet-5-5,a-en-liable_to_happen,liable_to_happen,en,a,Liable to happen,65,65.0,component,
+2026-11-28T22:38:36.849000000Z,1795905516849000000,2026-11-28T22:38:32.371000000Z,sol,gpt-6.2-sol,a-pl-usually,usually,pl,a,Zwykle,80,80.0,survey_header,0.0
+2026-11-28T22:38:37.058000000Z,1795905517058000000,2026-11-28T22:38:34.890000000Z,hydrogen,gemini-4-hydrogen-low,b-en-almost_always,almost_always,en,b,Almost always,95,95.0,component,
+2026-11-28T22:38:38.498000000Z,1795905518498000000,2026-11-28T22:38:36.187000000Z,sonnet,claude-sonnet-5-5,a-pl-certain,certain,pl,a,Pewne,99,99.0,survey_header,1.0
+2026-11-28T22:38:39.646000000Z,1795905519646000000,2026-11-28T22:38:37.060000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-never,never,pl,a,Nigdy,0,0.0,survey_header,0.0
+2026-11-28T22:38:40.882000000Z,1795905520882000000,2026-11-28T22:38:38.499000000Z,sonnet,claude-sonnet-5-5,a-pl-sometimes,sometimes,pl,a,Czasami,30,30.0,survey_header,5.0
+2026-11-28T22:38:41.706000000Z,1795905521706000000,2026-11-28T22:38:36.850000000Z,sol,gpt-6.2-sol,b-pl-doubtful,doubtful,pl,b,Wątpliwie,25,25.0,explicit,0.0
+2026-11-28T22:38:41.854000000Z,1795905521854000000,2026-11-28T22:38:39.648000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-usually,usually,pl,b,Zwykle,75,75.0,explicit,0.0
+2026-11-28T22:38:44.747000000Z,1795905524747000000,2026-11-28T22:38:41.857000000Z,hydrogen,gemini-4-hydrogen-low,a-en-chance,chance,en,a,Chance,50,50.0,component,
+2026-11-28T22:38:47.195000000Z,1795905527195000000,2026-11-28T22:38:42.193000000Z,sol,gpt-6.2-sol,b-pl-high_chance,high_chance,pl,b,Duża szansa,80,80.0,explicit,0.0
+2026-11-28T22:38:47.432000000Z,1795905527432000000,2026-11-28T22:38:44.760000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-doubtful,doubtful,pl,a,Wątpliwie,20,20.0,survey_header,0.0
+2026-11-28T22:38:49.945000000Z,1795905529945000000,2026-11-28T22:38:47.434000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-generally,generally,pl,a,Zazwyczaj,80,80.0,survey_header,30.0
+2026-11-28T22:38:51.704000000Z,1795905531704000000,2026-11-28T22:38:47.196000000Z,sol,gpt-6.2-sol,b-pl-probable,probable,pl,b,Można oczekiwać,75,75.0,explicit,0.0
+2026-11-28T22:38:52.829000000Z,1795905532829000000,2026-11-28T22:38:49.948000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-maybe,maybe,pl,b,Może,50,50.0,explicit,0.0
+2026-11-28T22:38:55.251000000Z,1795905535251000000,2026-11-28T22:38:52.831000000Z,hydrogen,gemini-4-hydrogen-low,b-en-uncertain,uncertain,en,b,Uncertain,50,50.0,component,
+2026-11-28T22:38:56.099000000Z,1795905536099000000,2026-11-28T22:38:51.705000000Z,sol,gpt-6.2-sol,a-en-almost_always,almost_always,en,a,Almost always,95,95.0,component,
+2026-11-28T22:38:57.760000000Z,1795905537760000000,2026-11-28T22:38:55.255000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-almost_impossible,almost_impossible,pl,b,Prawie niemożliwe,2,2.0,explicit,0.0
+2026-11-28T22:38:59.924000000Z,1795905539924000000,2026-11-28T22:38:57.762000000Z,hydrogen,gemini-4-hydrogen-low,b-en-unlikely,unlikely,en,b,Unlikely,20,20.0,component,
+2026-11-28T22:39:00.475000000Z,1795905540475000000,2026-11-28T22:38:56.100000000Z,sol,gpt-6.2-sol,a-en-usually,usually,en,a,Usually,80,80.0,component,
+2026-11-28T22:39:02.263000000Z,1795905542263000000,2026-11-28T22:38:59.928000000Z,hydrogen,gemini-4-hydrogen-low,a-en-very_often,very_often,en,a,Very often,85,85.0,component,
+2026-11-28T22:39:04.327000000Z,1795905544327000000,2026-11-28T22:39:02.265000000Z,hydrogen,gemini-4-hydrogen-low,a-en-always,always,en,a,Always,100,100.0,component,
+2026-11-28T22:39:04.927000000Z,1795905544927000000,2026-11-28T22:39:00.475000000Z,sol,gpt-6.2-sol,a-en-high_chance,high_chance,en,a,High chance,80,80.0,component,
+2026-11-28T22:39:06.999000000Z,1795905546999000000,2026-11-28T22:39:04.328000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-very_unlikely,very_unlikely,pl,b,Bardzo nieprawdopodobne,5,5.0,explicit,5.0
+2026-11-28T22:39:09.374000000Z,1795905549374000000,2026-11-28T22:39:07.001000000Z,hydrogen,gemini-4-hydrogen-low,a-en-often,often,en,a,Often,70,70.0,component,
+2026-11-28T22:39:09.412000000Z,1795905549412000000,2026-11-28T22:39:04.928000000Z,sol,gpt-6.2-sol,a-pl-generally,generally,pl,a,Zazwyczaj,80,80.0,survey_header,0.0
+2026-11-28T22:39:11.418000000Z,1795905551418000000,2026-11-28T22:39:09.376000000Z,hydrogen,gemini-4-hydrogen-low,a-en-very_likely,very_likely,en,a,Very likely,85,85.0,component,
+2026-11-28T22:39:13.878000000Z,1795905553878000000,2026-11-28T22:39:11.421000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-often,often,pl,a,Często,70,70.0,survey_header,0.0
+2026-11-28T22:39:13.969000000Z,1795905553969000000,2026-11-28T22:39:09.413000000Z,sol,gpt-6.2-sol,a-en-likely,likely,en,a,Likely,75,75.0,component,
+2026-11-28T22:39:16.838000000Z,1795905556838000000,2026-11-28T22:39:13.879000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-not_often,not_often,pl,b,Nieczęsto,20,20.0,explicit,0.0
+2026-11-28T22:39:18.420000000Z,1795905558420000000,2026-11-28T22:39:13.970000000Z,sol,gpt-6.2-sol,a-en-very_unlikely,very_unlikely,en,a,Very unlikely,10,10.0,component,
+2026-11-28T22:39:19.247000000Z,1795905559247000000,2026-11-28T22:39:16.840000000Z,hydrogen,gemini-4-hydrogen-low,a-en-liable_to_happen,liable_to_happen,en,a,Liable to happen,70,70.0,component,
+2026-11-28T22:39:21.846000000Z,1795905561846000000,2026-11-28T22:39:19.250000000Z,hydrogen,gemini-4-hydrogen-low,a-en-sometimes,sometimes,en,a,Sometimes,30,30.0,component,
+2026-11-28T22:39:23.038000000Z,1795905563038000000,2026-11-28T22:39:18.421000000Z,sol,gpt-6.2-sol,b-en-generally,generally,en,b,Generally,80,80.0,component,
+2026-11-28T22:39:24.216000000Z,1795905564216000000,2026-11-28T22:39:21.848000000Z,hydrogen,gemini-4-hydrogen-low,a-en-uncertain,uncertain,en,a,Uncertain,50,50.0,component,
+2026-11-28T22:39:27.164000000Z,1795905567164000000,2026-11-28T22:39:24.219000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-uncertain,uncertain,pl,b,Niepewne,50,50.0,explicit,0.0
+2026-11-28T22:39:27.565000000Z,1795905567565000000,2026-11-28T22:39:23.039000000Z,sol,gpt-6.2-sol,b-pl-maybe,maybe,pl,b,Może,50,50.0,explicit,0.0
+2026-11-28T22:39:29.492000000Z,1795905569492000000,2026-11-28T22:39:27.166000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-rarely,rarely,pl,a,Rzadko,15,15.0,survey_header,5.0
+2026-11-28T22:39:32.212000000Z,1795905572212000000,2026-11-28T22:39:29.494000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-liable_to_happen,liable_to_happen,pl,a,Może się zdarzyć,40,40.0,survey_header,30.0
+2026-11-28T22:39:32.485000000Z,1795905572485000000,2026-11-28T22:39:28.062000000Z,sol,gpt-6.2-sol,b-en-often,often,en,b,Often,75,75.0,component,
+2026-11-28T22:39:34.900000000Z,1795905574900000000,2026-11-28T22:39:32.214000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-not_often,not_often,pl,a,Nieczęsto,20,20.0,survey_header,0.0
+2026-11-28T22:39:37.187000000Z,1795905577187000000,2026-11-28T22:39:32.486000000Z,sol,gpt-6.2-sol,a-pl-never,never,pl,a,Nigdy,0,0.0,survey_header,0.0
+2026-11-28T22:39:37.641000000Z,1795905577641000000,2026-11-28T22:39:34.903000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-very_likely,very_likely,pl,b,Bardzo prawdopodobne,85,85.0,explicit,0.0
+2026-11-28T22:39:41.054000000Z,1795905581054000000,2026-11-28T22:39:37.644000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-usually,usually,pl,a,Zwykle,90,90.0,survey_header,15.0
+2026-11-28T22:39:41.298000000Z,1795905581298000000,2026-11-28T22:39:37.188000000Z,sol,gpt-6.2-sol,a-en-almost_never,almost_never,en,a,Almost never,2,2.0,component,
+2026-11-28T22:39:44.051000000Z,1795905584051000000,2026-11-28T22:39:41.057000000Z,hydrogen,gemini-4-hydrogen-low,b-en-never,never,en,b,Never,0,0.0,component,
+2026-11-28T22:39:45.699000000Z,1795905585699000000,2026-11-28T22:39:41.299000000Z,sol,gpt-6.2-sol,a-pl-certain,certain,pl,a,Pewne,100,100.0,survey_header,0.0
+2026-11-28T22:39:46.976000000Z,1795905586976000000,2026-11-28T22:39:44.053000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-probable,probable,pl,b,Można oczekiwać,70,70.0,explicit,5.0
+2026-11-28T22:39:49.338000000Z,1795905589338000000,2026-11-28T22:39:46.979000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-low_chance,low_chance,pl,a,Niska szansa,20,20.0,survey_header,0.0
+2026-11-28T22:39:49.929000000Z,1795905589929000000,2026-11-28T22:39:45.701000000Z,sol,gpt-6.2-sol,b-pl-chance,chance,pl,b,Jest szansa,40,40.0,explicit,10.0
+2026-11-28T22:39:51.893000000Z,1795905591893000000,2026-11-28T22:39:49.341000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-uncertain,uncertain,pl,a,Niepewne,50,50.0,survey_header,0.0
+2026-11-28T22:39:54.260000000Z,1795905594260000000,2026-11-28T22:39:51.895000000Z,hydrogen,gemini-4-hydrogen-low,b-en-low_chance,low_chance,en,b,Low chance,15,15.0,component,
+2026-11-28T22:39:55.337000000Z,1795905595337000000,2026-11-28T22:39:49.930000000Z,sol,gpt-6.2-sol,b-en-very_often,very_often,en,b,Very often,85,85.0,component,
+2026-11-28T22:39:56.453000000Z,1795905596453000000,2026-11-28T22:39:54.263000000Z,hydrogen,gemini-4-hydrogen-low,a-en-not_often,not_often,en,a,Not often,20,20.0,component,
+2026-11-28T22:39:58.562000000Z,1795905598562000000,2026-11-28T22:39:56.456000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-never,never,pl,b,Nigdy,0,0.0,explicit,0.0
+2026-11-28T22:39:59.808000000Z,1795905599808000000,2026-11-28T22:39:55.338000000Z,sol,gpt-6.2-sol,a-pl-expected,expected,pl,a,Oczekiwane,80,80.0,survey_header,0.0
+2026-11-28T22:40:01.517000000Z,1795905601517000000,2026-11-28T22:39:58.565000000Z,hydrogen,gemini-4-hydrogen-low,b-en-maybe,maybe,en,b,Maybe,50,50.0,component,
+2026-11-28T22:40:03.974000000Z,1795905603974000000,2026-11-28T22:40:01.519000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-likely,likely,pl,a,Prawdopodobnie,75,75.0,survey_header,0.0
+2026-11-28T22:40:06.374000000Z,1795905606374000000,2026-11-28T22:40:03.976000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-almost_impossible,almost_impossible,pl,a,Prawie niemożliwe,2,2.0,survey_header,0.0
+2026-11-28T22:40:06.518000000Z,1795905606518000000,2026-11-28T22:39:59.809000000Z,sol,gpt-6.2-sol,a-en-expected,expected,en,a,Expected,80,80.0,component,
+2026-11-28T22:40:08.867000000Z,1795905608867000000,2026-11-28T22:40:06.379000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-almost_always,almost_always,pl,b,Prawie zawsze,95,95.0,explicit,0.0
+2026-11-28T22:40:11.164000000Z,1795905611164000000,2026-11-28T22:40:06.519000000Z,sol,gpt-6.2-sol,b-en-unlikely,unlikely,en,b,Unlikely,25,25.0,component,
+2026-11-28T22:40:11.177000000Z,1795905611177000000,2026-11-28T22:40:08.869000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-very_unlikely,very_unlikely,pl,a,Bardzo nieprawdopodobne,5,5.0,survey_header,5.0
+2026-11-28T22:40:13.471000000Z,1795905613471000000,2026-11-28T22:40:11.180000000Z,hydrogen,gemini-4-hydrogen-low,b-en-likely,likely,en,b,Likely,70,70.0,component,
+2026-11-28T22:40:15.922000000Z,1795905615922000000,2026-11-28T22:40:11.164000000Z,sol,gpt-6.2-sol,a-pl-very_often,very_often,pl,a,Bardzo często,90,90.0,survey_header,5.0
+2026-11-28T22:40:16.542000000Z,1795905616542000000,2026-11-28T22:40:13.474000000Z,hydrogen,gemini-4-hydrogen-low,a-en-never,never,en,a,Never,0,0.0,component,
+2026-11-28T22:40:20.730000000Z,1795905620730000000,2026-11-28T22:40:16.543000000Z,hydrogen,gemini-4-hydrogen-low,b-en-possible,possible,en,b,Possible,40,40.0,component,
+2026-11-28T22:40:22.962000000Z,1795905622962000000,2026-11-28T22:40:20.731000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-always,always,pl,b,Zawsze,100,100.0,explicit,0.0
+2026-11-28T22:40:23.069000000Z,1795905623069000000,2026-11-28T22:40:17.013000000Z,sol,gpt-6.2-sol,a-en-impossible,impossible,en,a,Impossible,0,0.0,component,
+2026-11-28T22:40:25.589000000Z,1795905625589000000,2026-11-28T22:40:22.966000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-chance,chance,pl,b,Jest szansa,30,30.0,explicit,20.0
+2026-11-28T22:40:28.054000000Z,1795905628054000000,2026-11-28T22:40:25.592000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-almost_always,almost_always,pl,a,Prawie zawsze,90,90.0,survey_header,0.0
+2026-11-28T22:40:28.217000000Z,1795905628217000000,2026-11-28T22:40:23.069000000Z,sol,gpt-6.2-sol,a-pl-uncertain,uncertain,pl,a,Niepewne,50,50.0,survey_header,0.0
+2026-11-28T22:40:30.784000000Z,1795905630784000000,2026-11-28T22:40:28.056000000Z,hydrogen,gemini-4-hydrogen-low,a-en-very_unlikely,very_unlikely,en,a,Very unlikely,10,10.0,component,
+2026-11-28T22:40:33.113000000Z,1795905633113000000,2026-11-28T22:40:28.217000000Z,sol,gpt-6.2-sol,b-pl-almost_impossible,almost_impossible,pl,b,Prawie niemożliwe,1,1.0,explicit,0.0
+2026-11-28T22:40:33.571000000Z,1795905633571000000,2026-11-28T22:40:30.788000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-expected,expected,pl,a,Oczekiwane,85,85.0,survey_header,35.0
+2026-11-28T22:40:36.186000000Z,1795905636186000000,2026-11-28T22:40:33.576000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-always,always,pl,a,Zawsze,100,100.0,survey_header,0.0
+2026-11-28T22:40:38.170000000Z,1795905638170000000,2026-11-28T22:40:33.114000000Z,sol,gpt-6.2-sol,b-en-not_often,not_often,en,b,Not often,20,20.0,component,
+2026-11-28T22:40:38.813000000Z,1795905638813000000,2026-11-28T22:40:36.189000000Z,hydrogen,gemini-4-hydrogen-low,a-pl-almost_certain,almost_certain,pl,a,Prawie pewne,95,95.0,survey_header,0.0
+2026-11-28T22:40:41.094000000Z,1795905641094000000,2026-11-28T22:40:38.815000000Z,hydrogen,gemini-4-hydrogen-low,b-en-always,always,en,b,Always,100,100.0,component,
+2026-11-28T22:40:42.831000000Z,1795905642831000000,2026-11-28T22:40:38.171000000Z,sol,gpt-6.2-sol,a-pl-maybe,maybe,pl,a,Może,50,50.0,survey_header,0.0
+2026-11-28T22:40:44.916000000Z,1795905644916000000,2026-11-28T22:40:41.097000000Z,hydrogen,gemini-4-hydrogen-low,a-en-almost_never,almost_never,en,a,Almost never,5,5.0,component,
+2026-11-28T22:40:47.899000000Z,1795905647899000000,2026-11-28T22:40:42.832000000Z,sol,gpt-6.2-sol,b-en-possible,possible,en,b,Possible,50,50.0,component,
+2026-11-28T22:40:48.053000000Z,1795905648053000000,2026-11-28T22:40:44.919000000Z,hydrogen,gemini-4-hydrogen-low,b-en-usually,usually,en,b,Usually,75,75.0,component,
+2026-11-28T22:40:52.269000000Z,1795905652269000000,2026-11-28T22:40:47.900000000Z,sol,gpt-6.2-sol,a-en-almost_certain,almost_certain,en,a,Almost certain,95,95.0,component,
+2026-11-28T22:40:52.313000000Z,1795905652313000000,2026-11-28T22:40:48.055000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-expected,expected,pl,b,Oczekiwane,75,75.0,explicit,5.0
+2026-11-28T22:40:55.057000000Z,1795905655057000000,2026-11-28T22:40:52.315000000Z,hydrogen,gemini-4-hydrogen-low,b-pl-often,often,pl,b,Często,70,70.0,explicit,0.0
+2026-11-28T22:40:57.235000000Z,1795905657235000000,2026-11-28T22:40:52.270000000Z,sol,gpt-6.2-sol,a-en-very_likely,very_likely,en,a,Very likely,90,90.0,component,
+2026-11-28T22:41:01.863000000Z,1795905661863000000,2026-11-28T22:40:57.236000000Z,sol,gpt-6.2-sol,b-pl-usually,usually,pl,b,Zwykle,80,80.0,explicit,0.0
+2026-11-28T22:41:06.871000000Z,1795905666871000000,2026-11-28T22:41:01.864000000Z,sol,gpt-6.2-sol,b-en-sometimes,sometimes,en,b,Sometimes,50,50.0,component,
+2026-11-28T22:41:12.017000000Z,1795905672017000000,2026-11-28T22:41:07.397000000Z,sol,gpt-6.2-sol,b-en-chance,chance,en,b,Chance,50,50.0,component,
+2026-11-28T22:41:16.958000000Z,1795905676958000000,2026-11-28T22:41:12.018000000Z,sol,gpt-6.2-sol,b-en-probable,probable,en,b,Probable,75,75.0,component,
+2026-11-28T22:41:21.646000000Z,1795905681646000000,2026-11-28T22:41:16.960000000Z,sol,gpt-6.2-sol,a-pl-almost_always,almost_always,pl,a,Prawie zawsze,95,95.0,survey_header,0.0
+2026-11-28T22:41:26.890000000Z,1795905686890000000,2026-11-28T22:41:21.647000000Z,sol,gpt-6.2-sol,a-en-low_chance,low_chance,en,a,Low chance,20,20.0,component,
+2026-11-28T22:41:31.601000000Z,1795905691601000000,2026-11-28T22:41:26.891000000Z,sol,gpt-6.2-sol,b-en-almost_always,almost_always,en,b,Almost always,95,95.0,component,
+2026-11-28T22:41:36.760000000Z,1795905696760000000,2026-11-28T22:41:31.601000000Z,sol,gpt-6.2-sol,b-en-very_likely,very_likely,en,b,Very likely,90,90.0,component,
+2026-11-28T22:41:41.509000000Z,1795905701509000000,2026-11-28T22:41:36.761000000Z,sol,gpt-6.2-sol,b-pl-never,never,pl,b,Nigdy,0,0.0,explicit,0.0
+2026-11-28T22:41:46.321000000Z,1795905706321000000,2026-11-28T22:41:41.509000000Z,sol,gpt-6.2-sol,b-en-maybe,maybe,en,b,Maybe,50,50.0,component,
+2026-11-28T22:41:50.913000000Z,1795905710913000000,2026-11-28T22:41:46.322000000Z,sol,gpt-6.2-sol,b-en-almost_certain,almost_certain,en,b,Almost certain,95,95.0,component,
+2026-11-28T22:41:55.666000000Z,1795905715666000000,2026-11-28T22:41:50.914000000Z,sol,gpt-6.2-sol,b-en-always,always,en,b,Always,100,100.0,component,
+2026-11-28T22:42:01.105000000Z,1795905721105000000,2026-11-28T22:41:56.286000000Z,sol,gpt-6.2-sol,b-pl-almost_always,almost_always,pl,b,Prawie zawsze,95,95.0,explicit,0.0
+2026-11-28T22:42:05.635000000Z,1795905725635000000,2026-11-28T22:42:01.105000000Z,sol,gpt-6.2-sol,b-pl-low_chance,low_chance,pl,b,Niska szansa,20,20.0,explicit,5.0
+2026-11-28T22:42:10.864000000Z,1795905730864000000,2026-11-28T22:42:05.636000000Z,sol,gpt-6.2-sol,a-en-often,often,en,a,Often,75,75.0,component,
+2026-11-28T22:42:16.051000000Z,1795905736051000000,2026-11-28T22:42:10.865000000Z,sol,gpt-6.2-sol,b-pl-likely,likely,pl,b,Prawdopodobnie,75,75.0,explicit,0.0
+2026-11-28T22:42:20.895000000Z,1795905740895000000,2026-11-28T22:42:16.053000000Z,sol,gpt-6.2-sol,a-pl-unlikely,unlikely,pl,a,Mało prawdopodobne,20,20.0,survey_header,5.0
+2026-11-28T22:42:26.281000000Z,1795905746281000000,2026-11-28T22:42:20.897000000Z,sol,gpt-6.2-sol,a-en-not_often,not_often,en,a,Not often,20,20.0,component,
+2026-11-28T22:42:31.327000000Z,1795905751327000000,2026-11-28T22:42:26.283000000Z,sol,gpt-6.2-sol,b-pl-very_likely,very_likely,pl,b,Bardzo prawdopodobne,90,90.0,explicit,0.0
+2026-11-28T22:42:36.008000000Z,1795905756008000000,2026-11-28T22:42:31.328000000Z,sol,gpt-6.2-sol,a-pl-sometimes,sometimes,pl,a,Czasami,30,30.0,survey_header,10.0
+2026-11-28T22:42:40.648000000Z,1795905760648000000,2026-11-28T22:42:36.009000000Z,sol,gpt-6.2-sol,b-pl-always,always,pl,b,Zawsze,100,100.0,explicit,0.0
+2026-11-28T22:42:45.912000000Z,1795905765912000000,2026-11-28T22:42:40.649000000Z,sol,gpt-6.2-sol,a-en-never,never,en,a,Never,0,0.0,component,
+2026-11-28T22:42:51.217000000Z,1795905771217000000,2026-11-28T22:42:46.426000000Z,sol,gpt-6.2-sol,b-en-almost_never,almost_never,en,b,Almost never,5,5.0,component,
+2026-11-28T22:42:55.439000000Z,1795905775439000000,2026-11-28T22:42:51.219000000Z,sol,gpt-6.2-sol,a-en-almost_impossible,almost_impossible,en,a,Almost impossible,1,1.0,component,
+2026-11-28T22:43:00.442000000Z,1795905780442000000,2026-11-28T22:42:55.440000000Z,sol,gpt-6.2-sol,a-pl-rarely,rarely,pl,a,Rzadko,15,15.0,survey_header,5.0
+2026-11-28T22:43:05.500000000Z,1795905785500000000,2026-11-28T22:43:00.443000000Z,sol,gpt-6.2-sol,a-pl-often,often,pl,a,Często,75,75.0,survey_header,0.0
+2026-11-28T22:43:10.446000000Z,1795905790446000000,2026-11-28T22:43:05.501000000Z,sol,gpt-6.2-sol,b-en-high_chance,high_chance,en,b,High chance,80,80.0,component,
+2026-11-28T22:43:15.119000000Z,1795905795119000000,2026-11-28T22:43:10.447000000Z,sol,gpt-6.2-sol,b-pl-almost_never,almost_never,pl,b,Prawie nigdy,5,5.0,explicit,0.0
